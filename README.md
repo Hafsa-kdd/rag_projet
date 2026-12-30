@@ -4,10 +4,10 @@
 ```
 git clone https://github.com/Hafsa-kdd/rag_projet.git
 cd rag_projet
-pip install faiss-cpu numpy pyyaml
+pip install faiss-cpu numpy pyyaml openpyxl
 python -m tests.test_rag
 ```
-Ces trois paquets suffisent pour les tests. Pour exécuter les vrais modèles : `pip install -r requirements.txt`.
+Ces quatre paquets suffisent pour les tests. Pour exécuter les vrais modèles : `pip install -r requirements.txt`.
 
 ## Exécuter avec un GPU (Colab)
 1. Dans Colab : *Fichier* → *Ouvrir le notebook* → *GitHub* → `Hafsa-kdd/rag_projet` → `notebooks/01_rag_minimal.ipynb`.
@@ -36,6 +36,9 @@ Ne jamais mettre de mot de passe ni de clé d'API dans le code.
 | `src/generateur.py` | Prompt, LLM, contrôle des citations |
 | `src/pipeline.py` | Assemble le tout et mesure les latences |
 | `notebooks/02_bm25_vs_dense.ipynb` | Compare les deux récupérations sur quelques questions |
+| `src/questions.py` | Lit les questions d'évaluation et retrouve leur source dans le corpus |
+| `data/evaluation/questions.xlsx` | Questions, réponses et passages sources (voir le `LISEZMOI.md` du dossier) |
+| `tests/test_questions.py` | Vérifie les questions : `python -m tests.test_questions` |
 | `tests/test_rag.py` | Tests sans modèle : `python -m tests.test_rag` |
 
 Les modèles de la baseline sont des points de départ : à confirmer avec le classement MTEB.
