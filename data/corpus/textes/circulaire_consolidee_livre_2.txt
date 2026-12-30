@@ -1,0 +1,1287 @@
+LIVRE II
+
+GESTION POUR COMPTE DE TIERS
+
+Article II.0.1
+
+Au sens du présent Livre, on entend par :
+
+« OPC » :
+
+- les organismes de placement collectifs en valeurs mobilières – OPCVM, régis par le dahir portant loi n° 1-93-213 précité, tel que modifié et complété ;
+
+- les organismes de placement en capital risque – OPCR, régis par la loi n° 41-05 précitée;
+
+- les fonds de placement collectif en titrisation - FPCT, régis par la loi n° 33-06 précitée. « Société de gestion », selon le cas :
+
+- l’établissement de gestion d’OPCVM ;
+
+- la société de gestion d’OPCR ;
+
+- l’établissement gestionnaire du FPCT.
+
+« Porteur de part » :
+
+- les porteurs de parts de fonds communs de placements - FCP et les actionnaires de sociétés d’investissement à capital variable - SICAV ;
+
+- les porteurs de parts de fonds communs de placement à risque - FCPR et les actionnaires de sociétés de capital-risque - SCR ;
+
+- les porteurs de parts de FPCT.
+
+« Note d’information » :
+
+- pour les OPCVM, la note d’information prévue à l’article 86 du dahir portant loi n° 1-93-213 précité ;
+
+- pour les OPCR, le document d’information prévu à l’article 13 de la loi n° 41-05 précitée ;
+
+- pour les FPCT, le document d’information prévu de l’article 72 de la loi n° 33-06 précitée.
+
+TITRE I
+
+GESTION ET CONSERVATION DES ACTIFS
+
+Chapitre I Sociétés de gestion
+
+Section 1
+
+Procédure d’instruction des demandes d’agrément
+
+[Les dispositions de cette section ont été abrogées par l’AMMC]
+
+Section 2 Moyens nécessaires à l’exercice de l’activité
+
+Article II.1.9
+
+La société de gestion doit se doter des moyens humains, organisationnels, financiers et techniques adéquats lui permettant d’exercer convenablement l’activité pour laquelle l’agrément est demandé.
+
+La société de gestion veille en permanence à ce que lesdits moyens soient réunis pendant toute la période où elle exerce son activité et doit pouvoir en justifier à tout moment. L’adéquation des moyens est appréciée au regard de la nature, de l'importance et de la complexité de l’activité exercée. Elle est appréciée, également, au regard de l’évolution prévisible ou avérée de l’activité, de l’environnement légal et réglementaire et des pratiques de marché.
+
+Sous-section 1. Moyens organisationnels
+
+Paragraphe 1. Organigramme et manuel des procédures
+
+Article II.1.10
+
+L’organigramme de la société de gestion doit être détaillé, faisant apparaître les responsables des activités exercées, ainsi que l’organisation hiérarchique. L’organigramme doit être conçu de manière à permettre :
+
+- l’exercice des activités avec diligence et impartialité dans l’intérêt exclusif des porteurs de parts ;
+
+- la prévention des conflits d’intérêts ;
+
+- la séparation des métiers, notamment entre le back office et le middle office, la gestion et le commercial, en précisant les responsabilités, les prérogatives et les champs d’intervention respectifs ;
+
+- la confidentialité des informations.
+
+Article II.1.11
+
+La société de gestion élabore un manuel des procédures adapté à sa taille et aux activités qu’elle exerce. Ledit manuel comprend au moins :
+
+- un dispositif de prévention et gestion des conflits d’intérêt et de sauvegarde des intérêts des porteurs de parts ;
+
+- un dispositif de préservation de la confidentialité de l’information ;
+
+- un dispositif d’encadrement des fonctions sensibles ;
+
+- un dispositif de vigilance et de veille interne pour la prévention du blanchiment des capitaux et du financement du terrorisme ;
+
+- un dispositif assurant le respect permanent des dispositions légales et réglementaires relatives aux règles prudentielles applicables à la société de gestion.
+
+Outre les dispositions précitées, le manuel des procédures doit contenir les dispositions spécifiques minimales inhérentes à l’activité exercée par la société de gestion fixées à l’annexe II.1.B de la présente circulaire.
+
+La société de gestion communique les procédures ci-dessus aux membres de ses organes dirigeants et aux membres de son personnel et veille à leur respect strict.
+
+Article II.1.12
+
+L’AMMC peut exiger de la société de gestion communication de tout ou partie de ses procédures. Il peut demander à la société de gestion de les compléter ou/et les modifier lorsqu’il apparaît qu’elles ne sont pas à même d’assurer le respect des dispositions légales ou réglementaires en vigueur.
+
+Article II.1.13
+
+La société de gestion détermine, en fonction de la nature de ses activités et de son organisation, les catégories du personnel exerçant des fonctions sensibles, ainsi que les obligations qui en découlent.
+
+Sont réputées sensibles toutes fonctions liées au processus de prise de décision d’investissement et de relation avec les porteurs de parts.
+
+Article II.1.14
+
+La société de gestion peut externaliser, sous sa responsabilité, certaines de ses fonctions. Le projet d’externalisation est soumis à l’AMMC pour autorisation. L’AMMC s’assure que ladite externalisation n’affecte pas les conditions qui ont présidé à l’octroi de l’agrément.
+
+Paragraphe 2. Code déontologique
+
+Article II.1.15
+
+La société de gestion doit se doter d’un code déontologique édictant les règles de prévention contre les conflits d’intérêts et des règles à même de garantir le respect des principes d’équité, de transparence, d’intégrité du marché et de primauté de l’intérêt des porteurs de parts.
+
+La société de gestion s’assure en permanence du respect effectif du code déontologique par les membres de son personnel.
+
+Article II.1.16
+
+La société de gestion communique le code déontologique à tous les membres de son personnel avant la date de sa prise d’effet. Ces derniers doivent s’engager à respecter les règles qu’il édicte.
+
+Chaque fois que la société de gestion procède à une mise à jour de son code déontologique, elle en informe les membres de son personnel.
+
+La société de gestion adresse une copie du code déontologique à l’AMMC, dans un délai de quinze (15) jours à compter de la date de sa prise d’effet ou celle de sa mise à jour.
+
+Article II.1.17
+
+Sous réserve des dispositions de l’article II.1.29 de la présente circulaire, la société de gestion désigne en son sein une personne chargée de veiller au respect et à la mise à jour du code déontologique.
+
+Paragraphe 3. Contrôle interne
+
+Article II.1.18
+
+Toute société de gestion est tenue de mettre en place un dispositif de contrôle interne à même d’assurer la réalisation des objectifs suivants :
+
+- la fiabilité des opérations réalisées ;
+
+- la maîtrise et la surveillance des risques afférents aux activités exercées ;
+
+- la conformité aux lois et aux règlements. Ce dispositif est placé sous la responsabilité directe des organes de direction de la société de gestion.
+
+Article II.1.19
+
+La fonction de contrôle interne doit être permanente et être assurée par des personnes dont le rattachement hiérarchique en garantit l’indépendance.
+
+Article II.1.20
+
+La société de gestion désigne un contrôleur interne chargé de veiller à la mise en place et au bon fonctionnement du dispositif de contrôle interne.
+
+Préalablement à la désignation du contrôleur interne, la société de gestion s’assure de son honorabilité, ainsi que de sa connaissance du cadre légal et réglementaire en vigueur et de sa compétence professionnelle.
+
+Article II.1.21
+
+La société de gestion informe l’AMMC, par écrit, de l’identité de la personne désignée en qualité de contrôleur interne dès sa nomination. Elle lui transmet un dossier de présentation du contrôleur interne, comprenant notamment :
+
+- un curriculum vitae détaillant sa formation académique, ainsi que son expérience professionnelle ;
+
+- un extrait de son casier judiciaire, datant de moins d’un mois ;
+
+- le cas échéant, les déclarations des précédents employeurs attestant de ses compétences;
+
+- et tout élément jugé utile par la société de gestion afin de permettre d’apprécier la capacité du contrôleur interne à remplir sa mission.
+
+Article II.1.22
+
+Tout changement ou départ du contrôleur interne, quelle qu'en soit la cause, doit être notifié, par écrit et sans délai, par la société de gestion à l’AMMC, tout en indiquant les motifs du changement ou du départ.
+
+Le contrôleur interne sortant adresse sans délai à l’AMMC un courrier exposant les motifs de son départ.
+
+Article II.1.23
+
+Le contrôleur interne veille à la diffusion auprès du personnel et des dirigeants de toute nouveauté légale et/ou réglementaire, les sensibilise quant à son impact sur la société de gestion, sur ses activités, sur son organisation et sur ses procédures, le cas échéant.
+
+Il s’assure, également, de la conformité des opérations et des activités de la société de gestion aux lois et aux règlements en vigueur.
+
+Il tient, au moins une fois par an, une réunion de sensibilisation aux dispositions légales et réglementaires encadrant l’activité au profit de l’ensemble du personnel.
+
+Il tient une réunion de sensibilisation aux dispositions légales et réglementaires avec tout membre du personnel nouvellement recruté.
+
+Article II.1.24
+
+Dans le cadre de ses missions, le contrôleur interne:
+
+- contrôle la conformité des opérations et de l’activité de la société de gestion aux lois et aux règlements en vigueur, ainsi qu’aux procédures internes ;
+
+- vérifie la qualité des procédures spécifiques à l’activité de la société de gestion et la fiabilité des outils de contrôle ainsi que l’existence d’une cartographie des risques ;
+
+- établit un recueil de l’ensemble de la réglementation en vigueur. Il veille à la diffusion auprès du personnel et des dirigeants de toute nouveauté légale et/ou réglementaire et les sensibilise quant à son impact sur la société de gestion, sur ses activités, sur son organisation et sur ses procédures, le cas échéant ;
+
+- propose des actions d’amélioration des procédures et des contrôles ;
+
+- s'assure que les réclamations et les plaintes sont traitées avec diligence et célérité ;
+
+- veille à ce que les personnes recrutées par la société de gestion ne soient pas frappées par l’une des interdictions légales prévues par la législation régissant le marché de capitaux ;
+
+- effectue un suivi régulier des actions correctives des anomalies ;
+
+- tient une réunion de sensibilisation aux dispositions légales et réglementaires avec les membres du personnel ;
+
+- s’assure, à travers les contrôles qu’il effectue lui-même, ou par une autre personne qu'il aura préalablement désignée, qu’il existe :
+
+o un système de protection permanent et performant des accès informatiques ;
+
+o des procédures appropriées de sauvegarde des informations, rigoureusement respectées et périodiquement et régulièrement testées ;
+
+o un audit interne régulier des fonctionnalités du système d’information ;
+
+- porte, sans délai, à la connaissance de la hiérarchie de la société de gestion et de l’AMMC toute irrégularité relevée dans l’exercice de sa mission, ainsi que les mesures de régularisation entreprises ou envisagées ;
+
+- porte, sans délai, à la connaissance de l’AMMC tout changement significatif affectant le gestionnaire.
+
+Article II.1.25
+
+Le contrôleur interne est informé, dès leur réception, de toutes les réclamations et les plaintes formulées contre la société de gestion. Il consigne lesdites réclamations et plaintes dans un registre spécialement dédié à cet effet.
+
+Il s'assure que les réclamations et les plaintes reçues sont traitées avec diligence et célérité.
+
+Article II.1.26
+
+Le contrôleur interne élabore un rapport semestriel de contrôle, conforme quant à son contenu et à sa forme aux modèles arrêtés à l’annexe V.2 de la présente circulaire. Le modèle contient des mentions minimales que la société de gestion peut compléter par d’autres mentions, si elles lui semblent utiles. Le cas échéant, lesdits compléments doivent être précisés dans une annexe.
+
+Article II.1.27
+
+Le contrôleur interne s’assure de la transmission à l’AMMC, selon les délais et conditions prévus par ce dernier, de tous documents et informations requis de la société de gestion.
+
+Article II.1.28
+
+La société de gestion met à la disposition du contrôleur interne tous les moyens nécessaires à l'accomplissement de ses missions de façon indépendante, continue et efficace. Ces moyens tiennent compte de la taille de la société de gestion, ainsi que du volume et de la diversité de ses activités. A ce titre, le contrôleur interne doit :
+
+- disposer d’une documentation régulièrement mise à jour décrivant l’organisation des services, les procédures et l’ensemble des risques encourus du fait des activités exercées;
+
+- bénéficier d’une remontée d’information régulière des différents tableaux de bord, des fiches d’anomalies et de tout dysfonctionnement relevé dans le cadre de l’exercice de l’activité;
+
+- avoir accès, en temps utile, à l’information concernant tout événement affectant la vie sociale de la société de gestion ;
+
+- prendre connaissance de toutes réclamations et/ou plaintes formulées contre la société de gestion et rentrant, par leur objet, dans le cadre de l’activité de celle-ci soumise au contrôle de l’AMMC;
+
+- avoir la possibilité d’assister aux différentes réunions relatives aux placements des fonds ;
+
+- avoir accès à l’information concernant tout événement affectant la gestion d’OPC ;
+
+- avoir accès à tous les documents qu’il estime utiles à l’accomplissement de sa mission, y compris les documents relatifs aux systèmes d’information ; et
+
+- dans le cadre de l’exercice de ses fonctions, avoir accès, en mode consultation, à tous les systèmes utilisés par la société de gestion, notamment le système d’information, et tous les locaux utilisés par celle-ci, notamment les locaux techniques.
+
+Article II.1.29
+
+A défaut de désignation par la société de gestion d'un responsable de la déontologie, le contrôleur interne veille à la bonne application des règles déontologiques, à leur mise à jour et à leur diffusion auprès des organes dirigeants et de l'ensemble du personnel de la société de gestion.
+
+Sous-section 2. Moyens techniques et locaux
+
+Article II.1.30
+
+La société de gestion met en place un système d’information, comprenant notamment les procédures de travail, l’organisation, les ressources matérielles et les logiciels appropriés à son activité, à sa taille, à ses spécificités et au volume des données qu’elle traite. Elle doit disposer de la documentation nécessaire à chaque application ou progiciel utilisé, à savoir, le manuel d’installation, le manuel utilisateur et le guide d’administration.
+
+Article II.1.31
+
+La société de gestion assure la maintenance de son système d’information de manière à garantir sa fiabilité, sa disponibilité et sa couverture de l’ensemble des fonctionnalités nécessaires pour exercer son activité.
+
+Tout dysfonctionnement du système d’information affectant la disponibilité et l’intégrité des données ou ayant un impact sur le bon déroulement de l’activité et la qualité des services fournis doit être notifié, sans délai, à l’AMMC, en précisant les mesures entreprises ou à entreprendre pour y remédier.
+
+Article II.1.32
+
+La société de gestion met en place une politique de sécurité de l’information pour garantir la sécurité de son système d’information en termes de confidentialité, d’intégrité et de disponibilité des données et des services fournis.
+
+Elle met en place les moyens nécessaires pour garantir l’application de la politique de sécurité.
+
+Elle s’assure, pendant tout le cycle de vie du système d’information, de la capacité de celui-ci à garantir, pour chaque opération, la traçabilité de chaque étape de traitement.
+
+Le système d’information doit faire l’objet d’un audit tous les quatre (4) ans.
+
+Article II.1.33
+
+La société de gestion met en place une politique de sauvegarde en fonction du volume de données traitées, de leur criticité et de la durée de conservation de l’information. Cette politique doit contenir :
+
+- le périmètre à sauvegarder (serveurs, bases de données, données utilisateurs, etc.) ;
+
+- le type des données sauvegardées ;
+
+- la périodicité de la sauvegarde. La société de gestion s’assure de la mise en œuvre de la politique de sauvegarde et met en place les moyens nécessaires (procédures, matériel et logiciel) pour pouvoir récupérer les données en cas de perte.
+
+Article II.1.34
+
+La société de gestion doit se doter d’un système d’horodatage sécurisé permettant l’édition, de manière claire, des mentions obligatoires suivantes : dénomination de la société, année ; mois ; jour et heure exacte (HH;MM;SS). Elle doit disposer d’un horodateur de remplacement.
+
+La société de gestion doit installer un système d’horodatage au niveau de l’ensemble des postes de travail sur lesquels sont reçus ou transmis des ordres de souscription et de rachat.
+
+Le système d’horodatage doit couvrir l’ensemble des postes de travail sur lesquels sont reçus ou transmis des ordres de souscription et de rachat.
+
+La société de gestion est tenue d’horodater les ordres de souscription et de rachat à leur réception ainsi que les fiches d’allocation des ordres groupés avant leur transmission pour exécution.
+
+Article II.1.35
+
+La société de gestion met en place un système d’enregistrement téléphonique pour l’enregistrement ininterrompu et automatique de toutes les conversations tenues au moyen des postes téléphoniques dédiés à la réception des ordres des clients. Le système d’enregistrement téléphonique doit permettre une audibilité parfaite des enregistrements et une recherche rapide et multicritères des ordres téléphoniques. Les recherches doivent pouvoir se faire au minimum par les critères suivants :
+
+- date et heure ;
+
+- identifiant du poste ayant reçu ou émis l’appel.
+
+Article II.1.36
+
+Le local et les moyens techniques de la société de gestion doivent lui être dédiés exclusivement et ne peuvent être utilisés pour les besoins d’aucune autre activité.
+
+L’étendue des locaux de la société de gestion doit tenir compte du volume des activités exercées et de la taille des effectifs employés. L’agencement des espaces doit prévoir une séparation physique entre les fonctions incompatibles. Les bureaux des gérants de portefeuille doivent être physiquement séparés des autres fonctions internes et leur accès doit être sécurisé.
+
+La société de gestion s’assure que l’emplacement des espaces destinés à accueillir les clients ne perturbe pas le déroulement de l’activité et ne compromet pas la sécurité des données. En particulier, les clients ne peuvent accéder à la salle des archives ou à tout autre endroit contenant des informations confidentielles.
+
+La société de gestion doit disposer d’un local technique, ainsi que d’espaces pour le classement et l’archivage des documents remplissant toutes les conditions de sécurité, notamment au niveau de l’accès, de la sauvegarde des moyens matériels et des documents.
+
+Toute modification apportée à l’agencement des locaux et/ou à leur utilisation doit être portée à la connaissance de l’AMMC, sans délais.
+
+Sous-section 3. Moyens humains
+
+Article II.1.37
+
+La société de gestion s’assure de l’honorabilité de ses dirigeants et de son personnel et met en place les politiques adéquates pour s’assurer que ceux-ci respectent en permanence les règles déontologiques et de bonne conduite qui leurs sont applicables.
+
+Article II.1.38
+
+La société de gestion veille à ce que toute personne faisant partie de son personnel dispose des qualifications, des connaissances et de l'expertise requises pour exercer les fonctions qui lui sont confiées.
+
+Article II.1.39
+
+La société de gestion met en place une description détaillée des différentes fonctions et/ou postes précisant les compétences et les qualifications nécessaires pour les remplir. Les fiches de poste doivent être signées par les personnes concernées.
+
+Article II.1.40
+
+La société de gestion doit se donner les moyens de répondre, en termes de ressources humaines, aux changements liés à l’évolution des marchés financiers, de l’environnement technologique et réglementaire, ainsi qu’à un accroissement durable ou conjoncturel de l’activité.
+
+Elle procède régulièrement, au moins une fois par an, à l’évaluation du personnel en vue de s’assurer de sa connaissance des lois et des règlements en vigueur, ainsi que des procédures internes.
+
+Lorsque des insuffisances sont relevées ou au cas où des recrutements sont prévus, un plan de formation doit être élaboré ; il doit être adapté aux besoins spécifiques de l’activité de la société de gestion.
+
+En application de ce plan, l’ensemble des moyens de formation, internes et externes, nécessaires au bon déroulement de l’activité, est régulièrement mis en œuvre et évalué.
+
+Article II.1.41
+
+La société de gestion veille à ce que les fonctions dont l’exercice nécessite une habilitation soient exercées par des personnes dûment habilitées.
+
+L’organisation doit être conçue de manière à assurer la continuité du service. A cet effet, elle doit prévoir un plan de continuité de l’activité.
+
+Section 3 Règles déontologiques relatives à la gestion des OPC
+
+Article II.1.42
+
+Les OPC sont gérés dans l’intérêt exclusif des porteurs de parts et dans le respect de leur politique d’investissement. Les opérations réalisées par les sociétés de gestion doivent être motivées exclusivement par leur intérêt économique pour les OPC qu’elles gèrent.
+
+Article II.1.43
+
+En cas de gestion de plusieurs OPC, la société de gestion doit le faire avec la même diligence.
+
+La société de gestion avise sans délai et par écrit l’AMMC de toute opération directe réalisée entre les OPC qu’elle gère, à l’exception des opérations de pensions qui peuvent être communiquées à l’AMMC de manière hebdomadaire. Elle en précise les caractéristiques et les motivations.
+
+Les opérations entre OPC gérés par la même société de gestion doivent être systématiquement consignées dans un registre spécialement tenu à cet effet par la société de gestion.
+
+Article II.1.44
+
+Lorsque la société de gestion transmet à la société de bourse un ordre de bourse groupé pour le compte de plusieurs OPC qu’elle gère, elle doit avoir défini au préalable les règles d’affectation dudit ordre et les respecter. Dans le cas d’une exécution partielle de l’ordre de bourse groupé, l’allocation est faite au prorata des règles d’affectation préalablement établies. Lorsque l’exécution est réalisée à des cours de bourse différents, un cours moyen pondéré est appliqué aux OPC concernés.
+
+La société de gestion doit être à tout moment en mesure de justifier la définition au préalable des règles d’affectation de ses ordres de bourse groupés et leur motivation.
+
+La société de gestion tient un registre spécial, où elle consigne les ordres globalisés donnés et exécutés, faisant mention de :
+
+- l’identité des OPC bénéficiaires ;
+
+- la méthode de répartition et sa motivation ; et
+
+- les résultats de l’allocation.
+
+Article II.1.45
+
+La société de gestion doit choisir la société de bourse en charge de l’exécution de ses ordres de bourse eu égard exclusivement à l’intérêt des porteurs de parts. Ce choix doit se baser sur des critères de sécurité, de coût et de qualité de service.
+
+La société de gestion et ses dirigeants ne doivent pas percevoir une rétrocession sur la commission ou les frais d’intermédiation de la part des sociétés de bourse auxquelles ils ont recours pour l’exécution des ordres de bourse pour le compte des OPC qu’ils gèrent.
+
+Article II.1.46
+
+La société de gestion, ainsi que les membres de son personnel et ses dirigeants qui interviennent dans la prise des décisions d'investissement de l’OPC, ne doivent pas:
+
+- acheter, souscrire ou vendre des titres, pour leur compte, directement ou par l'entremise ou au nom d'autres personnes, dès que la décision de vendre ou d’acheter lesdits titres est prise et ce, jusqu'au lendemain de la date de transmission de l’ordre de bourse par la société de gestion ;
+
+- acheter, souscrire ou vendre, pour leur compte, directement ou par l'entremise ou au nom d'autres personnes, des titres qu'ils comptent recommander à l'achat ou à la vente à l’OPC.
+
+Les dispositions du présent article ne s’appliquent pas aux opérations d’appel public à l’épargne.
+
+Article II.1.47
+
+Les dirigeants et les membres du personnel de la société de gestion ne doivent pas effectuer des opérations de bourse pour leur compte propre par l’intermédiaire d’une société de bourse autre que celle désignée par la société de gestion.
+
+Ils peuvent, dans le cadre d’une opération financière, acquérir ou souscrire des titres par l’intermédiaire d’une autre société de bourse, lorsque celle désignée par la société de gestion n’est pas membre du syndicat de placement. La souscription ou l’acquisition est déclarée à la société de gestion par le dirigeant ou le membre du personnel concerné, dès réception de l’avis de confirmation.
+
+Article II.1.48
+
+La société de gestion est tenue de consigner de manière chronologique sur un registre spécial toute opération de souscription et de rachat effectuée dans l’un des OPC qu’elle gère pour son propre compte ou pour le compte de l’un de ses dirigeants ou membre du personnel.
+
+Les dirigeants et les membres du personnel de la société de gestion sont tenus de conserver, pendant une durée minimale de deux (2) mois, les titres souscrits dans l’un des OPC gérés par ladite société de gestion, à l’exception des OPCVM monétaires tels que définis à l’article 4 de l’arrêté du ministre des finances et de la privatisation n° 1670-07 du 10 chaabane 1428 (24 août 2007) relatif à la classification des organismes de placement collectif en valeurs mobilières.
+
+Article II.1.49
+
+Tout dirigeant ou membre du personnel de la société de gestion doit remettre au contrôleur interne, préalablement à la transmission d’un ordre de bourse pour compte propre, une déclaration contenant les renseignements suivants :
+
+- le nom de l'intéressé ;
+
+- le nom de la société de bourse ou du réseau collecteur ;
+
+- l’établissement dépositaire ;
+
+- la désignation de la valeur ;
+
+- le nombre de titres ;
+
+- la date de l’ordre ;
+
+- la valeur de l’opération ;
+
+- le sens de l’opération. La société de gestion tient un registre spécial sur lequel elle consigne, de manière chronologique, toutes les opérations de bourse réalisées par ses dirigeants et les membres de son personnel pour leur propre compte.
+
+La société de gestion est tenue de recueillir, avant le 31 janvier de chaque année civile, les déclarations personnelles de tous les membres de son personnel et de ses dirigeants sur leurs portefeuilles de valeurs mobilières et valeurs mobilières assimilées, au sens des articles 2 et 3 du dahir portant loi n° 1-93-211 précité, arrêté au 31 décembre de l'année précédente. Si le membre du personnel ou le dirigeant ne détient pas de portefeuille, la déclaration doit comporter la mention « néant ».
+
+Article II.1.50
+
+Les dispositions de la présente section s’appliquent également aux dirigeants et aux membres du personnel des SICAV qui s’autogèrent.
+
+Chapitre II Conservation des actifs
+
+Section 1 Conservation des actifs d’OPCVM
+
+Article II.1.51
+
+En application des dispositions des articles 28 et 67 du Dahir portant loi n° 1-93-213 précité, l’établissement dépositaire assure la garde des actifs de l’OPCVM, reçoit les souscriptions et effectue les rachats d’actions ou de parts. Il exécute les ordres de la SICAV ou de la société de gestion concernant les achats et les ventes de titres, ainsi que ceux relatifs à l’exercice des droits de souscription et d’attribution attachés aux valeurs comprises dans les actifs des OPCVM. Il en assure tout encaissement et paiement.
+
+Article II.1.52
+
+L’établissement dépositaire tient un relevé chronologique des opérations réalisées pour le compte de l’OPCVM, en application des dispositions de l’article 67 du Dahir portant loi n° 1-93-213 précité. Ledit relevé doit comporter les mentions suivantes :
+
+- date de l’opération ;
+
+- date de valeur de l’opération ;
+
+- type de l’opération ;
+
+- valeur objet de l’opération ;
+
+- sens de l’opération ;
+
+- quantité objet de l’opération ;
+
+- cours de la transaction, le cas échéant;
+
+- montant net de l’opération ;
+
+- identité de la société de bourse intermédiaire, le cas échéant ;
+
+- libellé de la contrepartie, le cas échéant.
+
+Article II.1.53
+
+L’établissement dépositaire effectue, dans les deux (2) jours qui suivent le calcul de la valeur liquidative, le rapprochement entre, d’une part, le portefeuille obtenu de la société de gestion et les titres inscrits au compte de l’OPCVM et, d’autre part, entre le nombre de parts obtenu de la société de gestion et celui inscrit dans ses livres. Il contrôle, à chaque calcul de la valeur liquidative, le montant des espèces détenu par l’OPCVM, au regard des mouvements ayant affecté le compte de ce dernier.
+
+Article II.1.54
+
+L’établissement dépositaire ne peut effectuer aucune opération sur les actifs dont il assure la conservation sans instruction de la société de gestion.
+
+Article II.1.55
+
+L’établissement dépositaire informe, par écrit et dès qu’il en aura pris connaissance, la société de gestion des évènements affectant la vie des titres détenus en portefeuille.
+
+Article II.1.56
+
+L’établissement dépositaire s’assure de la conformité des frais de gestion appliqués avec ceux indiqués dans la note d'information. Il s’assure, également, de la conformité des commissions de souscription et de rachat prélevées et acquises à l’OPCVM avec celles indiquées dans la note d'information.
+
+Article II.1.57
+
+La société de gestion informe l’établissement dépositaire de l’exécution des ordres d’achat et de vente de titres et ce, au plus tard, à la fin de la journée de l’exécution.
+
+Article II.1.58
+
+L’établissement dépositaire assure, au niveau de ses propres guichets de commercialisation, l’affichage de la valeur liquidative des OPCVM dont il assure la commercialisation, tel qu’indiqué dans la note d’information.
+
+L’affichage de la valeur liquidative doit intervenir au plus tard le lendemain du jour de son calcul.
+
+Article II.1.59
+
+L’établissement dépositaire apprécie, à travers des sondages, la cohérence des informations produites par la société de gestion, dans le respect des règles de déontologie, d’indépendance des parties et de la convention les liant.
+
+En particulier, il apprécie la cohérence du calcul de la valeur liquidative, sur la base des méthodes d’évaluation des actifs qui lui sont communiquées par la société de gestion.
+
+Article II.1.60
+
+L’établissement dépositaire s’assure, en permanence et a posteriori, du respect par la société de gestion des règles prudentielles, de la classification, de l’orientation d’investissement et de la politique de placement, telles que spécifiées dans la note d'information. Il n’exerce aucun contrôle sur l’opportunité des décisions de gestion de la société de gestion.
+
+Article II.1.61
+
+Lorsque le capital d’une SICAV ou l’actif net d’un FCP atteint la moitié des montants minima respectifs prévus à l’article 31 du dahir portant loi n° 1-93-213 précité, l’établissement dépositaire en avertit sans délai la société de gestion et lui demande la suspension des rachats.
+
+Sans préjudice de l’obligation d’information qui incombe à la société de gestion en la matière, l’établissement dépositaire en avertit, en même temps, l’AMMC.
+
+Article II.1.62
+
+L'établissement dépositaire met en place un dispositif permettant de corriger les anomalies relevées dans l'exercice de sa mission de contrôle.
+
+Il adresse à la société de gestion, au plus tard le lendemain du jour où il a relevé l’anomalie, un courrier relatant les faits constatés et demandant leur régularisation, en précisant le délai.
+
+Si, à l’expiration du délai imparti, la régularisation n’a pas été effectuée, l’établissement dépositaire adresse un rappel écrit à la société de gestion, exigeant le rétablissement immédiat de la situation. Il en informe immédiatement l’AMMC et le commissaire aux comptes.
+
+En cas de dépassement, l’établissement dépositaire enjoint, par écrit, la société de gestion à ne plus donner d’ordres qui pourraient aggraver ledit dépassement.
+
+Article II.1.63
+
+A l’issue de chaque contrôle effectué, l’établissement dépositaire consigne, dans un registre des contrôles, les examens et les contrôles effectués, ainsi que les résultats obtenus. Ce registre doit permettre d’établir, à tout moment, un rapprochement entre les contrôles qui incombent à l’établissement dépositaire et ceux qu’il a réalisés.
+
+Article II.1.64
+
+L’établissement dépositaire exige, pour tous les écrits adressés à la société de gestion en application des dispositions de la présente section, un accusé de réception.
+
+Article II.1.65
+
+Lorsque la SICAV est autogérée, les dispositions de la présente section relatives à la société de gestion lui sont applicables.
+
+TITRE II LES ORGANISMES DE PLACEMENT COLLECTIFS
+
+Chapitre I Agrément, avis et visa
+
+Article II.2.1
+
+Préalablement à la commercialisation d’un Organisme de placement collectif - OPC, la demande d’agrément, d’avis ou de visa est adressée à l’AMMC par sa société de gestion.
+
+Les dispositions du présent titre, qui s’appliquent à la société de gestion d’OPCVM, sont applicables, dans les mêmes conditions, à la SICAV, lorsque celle-ci est autogérée. Au sens de la présente circulaire, une SICAV est autogérée lorsqu’elle ne délègue pas sa gestion à une société de gestion.
+
+Article II.2.2
+
+Toute modification des documents soumis à agrément, avis ou visa de l’AMMC, est soumise, dans les mêmes conditions, à un nouvel agrément, avis ou visa préalable de l’AMMC.
+
+Section 1
+
+Agrément du règlement de gestion et des statuts d’OPC
+
+Article II.2.3
+
+En application des dispositions des articles 15 et 21 du dahir portant loi n° 1-93-213 précité et de l’article 34 de la loi n° 33-06 précitée, sont soumis à l’agrément par l’AMMC :
+
+- le projet des statuts des SICAV, selon le modèle arrêté à l’annexe II.2.A ;
+
+- le projet de règlement de gestion des FCP, selon le modèle arrêté à l’annexe II.2.B ;
+
+- le projet de règlement de gestion des FPCT faisant appel public à l’épargne – APE, selon le modèle arrêté à l’annexe II.2.C.
+
+Article II.2.4
+
+La demande d’agrément doit être accompagnée d’un dossier comprenant les documents et informations fixés, selon le type d’OPC à agréer, dans la liste prévue à l’annexe II.2.D de la présente circulaire.
+
+A la réception du dossier visé à l’alinéa précédent, l’AMMC vérifie l’exhaustivité des documents fournis. Lorsque le dossier est complet, l’AMMC délivre à la société de gestion, dans un délai de cinq (5) jours, un récépissé dûment daté et signé attestant du dépôt du dossier. Lorsque le dossier n’est pas complet, l’AMMC rejette la demande d’agrément.
+
+Article II.2.5
+
+L’AMMC peut convoquer les fondateurs de l’OPC à un ou plusieurs entretiens d’agrément et visiter les locaux de la société de gestion.
+
+Il peut, également, demander tout complément de documents et/ou d’informations, aussi bien sur l’OPC en cours de création que sur les personnes et/ou organismes qui interviennent dans son fonctionnement.
+
+Il peut exiger la certification conforme à l’original de tout document dont seule la copie a été fournie.
+
+Article II.2.6
+
+En application des dispositions de l’article 34 du dahir portant loi n° 1-93-213 précité et de l’article 34 de la loi n° 33-06 précitée, l’octroi ou le refus d’agrément est notifié aux requérants par courrier contre accusé de réception, dans un délai de quarante-cinq (45) jours à compter de la date du dépôt du dossier complet.
+
+L’instruction de la demande d’agrément est suspendue systématiquement suite à toute demande de complément de documents ou d’informations formulée par l’AMMC.
+
+Si au terme d’un délai de trente (30) jours de suspension, le dossier n’est pas complété, l’instruction est considérée définitivement close. Un courrier de notification de clôture de l’instruction et de refus d’agrément est transmis aux requérants, dans les conditions prévues à l’alinéa premier du présent article.
+
+Article II.2.7
+
+Toute demande d’agrément d’une modification du règlement de gestion ou des statuts d’un OPC doit être suivie d’une demande de visa de la mise à jour de la note d’information, dans les conditions prévues à la section 3 du présent Chapitre.
+
+Une liste indicative des modifications nécessitant un renouvellement d’agrément et/ou une mise à jour de la note d’information et de la fiche signalétique des OPCVM est prévue à l’annexe II.2.L de la présente circulaire.
+
+Section 2
+
+Avis sur la note d’information, le règlement de gestion et les statuts d’OPC
+
+Article II.2.8
+
+En application des dispositions des articles 33 et 72 de la loi n° 33-06 précitée et des articles 12 et 13 de la loi n° 41-05 précitée, sont soumis à l’avis de l’AMMC:
+
+- le projet de règlement de gestion des FPCT ne faisant pas APE ;
+
+- le projet de note d’information des FPCT ne faisant pas APE ;
+
+- le projet de note d’information des OPCR ne faisant pas APE ;
+
+- le projet des statuts des sociétés de capital-risque – SCR ;
+
+- le projet de mandat de gestion des SCR ;
+
+- le projet de règlement de gestion des fonds communs de placement à risque– FCPR.
+
+Article II.2.9
+
+Les documents visés à l’article II.2.8 ci-dessus sont soumis à l’avis de l’AMMC avant la constitution de l’OPC. Ils doivent contenir les mentions minimales requises par les textes législatifs et réglementaires en vigueur.
+
+Article II.2.10
+
+La demande de l’avis de l’AMMC concernant la constitution d’un OPCR ou d’un FPCT doit être accompagnée d’un dossier comprenant les documents et informations suivants :
+
+- le projet de note d’information, selon les modèles des annexes II.2.E et II.2.F ;
+
+- le projet de statuts, lorsqu’il s'agit d'une SCR, selon le modèle de l’annexe II.2.G;
+
+- le projet de règlement de gestion lorsqu’il s'agit d'un FCPR, selon le modèle de l’annexe II.2.H ;
+
+- le projet de règlement de gestion, lorsqu’il s’agit d’un FPCT, selon le modèle de l’annexe II.2.I ;
+
+- la mise à jour, le cas échéant, des informations concernant la société de gestion,
+
+- tout autre document demandé par l’AMMC, qui serait nécessaire à l’instruction de la demande.
+
+Ces documents doivent être actualisés en permanence et au fur et à mesure des changements éventuellement opérés.
+
+La société de gestion peut communiquer à l’AMMC tout autre document ou information qu’elle estime nécessaire à l’instruction de la demande.
+
+Article II.2.11
+
+En application des dispositions des articles 12 et 13 de la loi n° 41-05 précitée, l’AMMC examine la conformité des documents qui lui sont soumis pour avis au regard des dispositions de la loi. Elle vérifie, principalement, si toutes les mentions légales minimales sont contenues dans lesdits documents et si leur contenu est conforme à ce que la loi exige. Elle transmet ses observations, le cas échéant, à la société de gestion, afin qu’elle rectifie lesdits documents. En l’absence d’observations, elle lui en fait part.
+
+Le délai de traitement d’une demande d’avis est de trois (3) semaines, à compter de la date du dépôt du document objet de l’avis, sous réserve de la suspension de délai pour demande d’information complémentaire.
+
+Article II.2.12
+
+Dans les quarante-cinq (45) jours qui suivent la constitution de l’OPC, la société de gestion transmet à l’AMMC les documents définitifs, dûment signés, ayant fait l’objet d’avis, ainsi que tout autre document et publication relatifs à la constitution de l’OPC.
+
+Section 3 Visa de la note d’information
+
+Article II.2.13
+
+En application des dispositions de l’article 86 du dahir portant loi n° 1-93-213 précité, de l’article 13 de la loi n° 41-05 précitée et de l’article 72 de la loi n° 33-06 précitée, sont soumis au visa de l’AMMC:
+
+- la note d’information d’OPCVM ;
+
+- la note d’information d’OPCR faisant APE ; et
+
+- la note d’information de FPCT faisant APE.
+
+Sous-section 1. Demande de visa
+
+Article II.2.14
+
+Le projet de note d’information doit être accompagné des documents suivants :
+
+- une demande de visa, dûment établie par la société de gestion de l’OPC ;
+
+- un projet de fiche signalétique pour les OPCVM, selon le modèle de l’annexe II.2.K ;
+
+- les projets de supports publicitaires, le cas échéant ; et
+
+- tout autre document ou information, demandé par l’AMMC, qui serait nécessaire à l’instruction du dossier.
+
+Article II.2.15
+
+La note d’information est établie conformément aux modèles-types figurant aux annexes II.2.E, II.2.F et II.2.J. Elle doit comprendre tous les éléments nécessaires à l’information des souscripteurs pour leur permettre d’apprécier le produit proposé.
+
+La note d’information doit être rédigée dans un style neutre, sans atténuer l’aspect défavorable de l’information, ni en accentuer l’aspect favorable. Les informations doivent être conformes à celles contenues dans le dossier d’agrément, le cas échéant.
+
+Un extrait de la note d’information de l’OPCR ou du FPCT doit être établi, également, en langues arabe et anglaise, selon les modèles figurant aux annexes II.2.E et II.2.F.
+
+La fiche signalétique des OPCVM doit être établie, également, en langues arabe et anglaise, selon le modèle de l’annexe II.2.K visé à l’article II.2.14 ci-dessus.
+
+L’AMMC peut, dans les formes qu’il fixe, demander à la société de gestion de l’OPC d’y insérer toute information complémentaire ou justification qu’il juge nécessaire.
+
+Article II.2.16
+
+L’AMMC peut demander des précisions sur le contenu du projet de la note d’information. Il peut, à tout moment, demander tout document ou information complémentaire nécessaire à l’instruction de la note d’information.
+
+Il peut exiger la certification conforme à l’original de tout document dont seule la copie a été fournie.
+
+Article II.2.17
+
+En application des dispositions de l’article 21 du dahir portant loi n° 1-93-212 précité, l’octroi ou le refus de visa est notifié à la société de gestion et, le cas échéant, à l’établissement dépositaire par courrier contre accusé de réception, dans un délai de soixante (60) jours à compter de la date du dépôt du dossier complet, sous réserve de la suspension de délai pour demande d’information complémentaire.
+
+L’instruction du dossier est systématiquement suspendue suite à toute demande de précisions ou de complément de documents ou d’informations par l’AMMC.
+
+Si au terme d’un (1) mois de suspension, le dossier n’a toujours pas été complété, l’instruction est considérée définitivement close. Un courrier de notification de clôture de l’instruction et de refus de visa est transmis, dans les conditions prévues à l’alinéa premier du présent article, à la société de gestion et, le cas échéant, à l’établissement dépositaire.
+
+Sous-section 2. Publication, diffusion et mise à jour de la note d’information
+
+Article II.2.18
+
+Lorsque la publication de la note d’information ou de sa mise à jour est requise par la loi, elle est faite dans un journal d’annonces légales, dont la liste est fixée par arrêté du ministre des finances, à l’initiative de la société de gestion, dans un délai maximum de dix (10) jours à compter de la date du visa.
+
+Article II.2.19
+
+Lorsque la note d’information publiée contient des omissions ou des erreurs, celles-ci doivent faire l’objet d’un erratum publié dans le même journal utilisé pour la publication de ladite note.
+
+La publication de l’erratum doit intervenir au plus tard cinq (5) jours après la constatation de l’omission ou de l’erreur.
+
+Article II.2.20
+
+Après visa, et dès sa publication, la note d’information est mise, sans frais, à la disposition des souscripteurs dans les lieux de commercialisation.
+
+Article II.2.21
+
+La note d’information est mise à jour chaque fois qu’un changement affecte des informations qu’elle contient.
+
+La société de gestion transmet à l’AMMC, en même temps que la demande de mise à jour de la note d’information, un document qui reprend les changements objets de la mise à jour, ainsi que tout document justifiant lesdits changements.
+
+Article II.2.22
+
+A l’exception des changements requis par des modifications légales ou réglementaires, tout changement affectant la note d’information entre en vigueur après publication du communiqué de presse informant les souscripteurs sur le changement opéré.
+
+Certains changements ouvrent aux souscripteurs la possibilité de sortie sans frais pendant une période de trois mois à compter de la date de publication du communiqué informant le public desdits changements. Ces changements sont fixés à l’annexe II.2.L.
+
+Chapitre II Fonctionnement des OPC
+
+Section 1 Règles applicables aux OPCVM
+
+Sous-section 1. Classification des OPCVM
+
+Article II.2.23
+
+En application des dispositions de l’article premier-1 du dahir portant loi n° 1-93-213 précité, les OPCVM sont classés par catégorie en fonction de la stratégie d’investissement, de la composition et de la nature des actifs.
+
+Article II.2.24
+
+En application des dispositions de l’arrêté du ministre chargé des finances n° 1670-07, tel que modifié et complété, les différentes catégories d’OPCVM sont :
+
+- les OPCVM « actions » ;
+
+- les OPCVM « obligations» ;
+
+- les OPCVM « monétaires » ;
+
+- les OPCVM « contractuels » ;
+
+- les OPCVM « diversifiés ».
+
+Article II.2.25
+
+Sous réserve des dispositions légales et réglementaires en vigueur, la stratégie d’investissement d’un OPCVM définit la façon dont l’OPCVM sera géré afin de répondre aux objectifs de gestion annoncés aux investisseurs. La stratégie d’investissement est définie par la combinaison d’un certain nombre de paramètres déterminants pour la gestion de l’OPCVM, notamment :
+
+- l’horizon de placement,
+
+- le profil de risque,
+
+- la pondération entre les différentes classes d’actifs,
+
+- l’indicateur de référence,
+
+- la fourchette de sensibilité,
+
+- les secteurs d’activité,
+
+- le mécanisme de garantie ou de protection,
+
+- les zones géographiques d’investissement. Toute précision supplémentaire est laissée à l’appréciation de la société de gestion de l’OPCVM concerné, sous réserve des remarques éventuelles de l’AMMC.
+
+La définition et les modalités pratiques de calcul de la sensibilité d’un OPCVM sont précisées à l’annexe II.2.M de la présente circulaire.
+
+Article II.2.26
+
+Les OPCVM obligations peuvent opter pour une stratégie d’investissement « à court terme », ou « à moyen et long terme ».
+
+I. Un OPCVM « obligations court terme » respecte en permanence les critères suivants :
+
+a) Un OPCVM « obligations court terme » est en permanence investi à hauteur de 90% au moins de ses actifs, hors titres d’OPCVM « obligations court terme », créances représentatives des opérations de pension qu'il effectue en tant que cessionnaire et liquidités, en titres de créances ;
+
+b) Un OPCVM « obligations court terme » ne peut détenir ni actions, ni certificats d’investissement, ni droits d’attribution ou de souscription, ni parts d’OPCVM « actions », ni parts d’OPCVM « diversifiés », ni parts d’OPCVM « contractuels ».
+
+c) La sensibilité d’un OPCVM « obligations court terme » est en permanence comprise entre 0,5 (exclu) et 1,1 (inclus).
+
+II. Un OPCVM « obligations moyen et long terme » respecte en permanence les critères suivants :
+
+a) Un OPCVM « obligations moyen et long terme » est en permanence investi à hauteur de 90% au moins de ses actifs, hors titres d’OPCVM « Obligations moyen et long terme », créances représentatives des opérations de pension qu'il effectue en tant que cessionnaire et liquidités, en titres de créances.
+
+b) La sensibilité d’un OPCVM « obligations moyen et long terme » est en permanence supérieure à 1,1 (exclu).
+
+La société de gestion doit mentionner, lorsqu’elle présente la stratégie de placement de l’OPCVM, la fourchette de sensibilité à l’intérieur de laquelle il est géré, c’est-à-dire, la sensibilité minimale et la sensibilité maximale que son portefeuille peut atteindre. L’écart entre les deux sensibilités ne peut dépasser 400 points de base, sauf dérogation expresse de l’AMMC. Une telle dérogation peut être demandée lorsque la stratégie d’investissement est dictée au gestionnaire par un comité d’investissement externe audit gestionnaire.
+
+Article II.2.27
+
+La sensibilité d’un OPCVM « monétaire » est en permanence inférieure ou égale à 0,5.
+
+Sous-section 2. Modalités pratiques
+
+applicables à l’évaluation des valeurs apportées à l’OPCVM ou détenues par lui
+
+Article II.2.28
+
+En cas de non-respect exceptionnel et ponctuel des règles édictées par la présente sous -section, l’OPCVM concerné en rend compte, sans délai, à l’AMMC en indiquant les causes du non-respect et les mesures prises pour régulariser la situation.
+
+Toutefois, si les méthodes utilisées par l’OPCVM, en application des dispositions de la présente sous – section, deviennent inadaptées, l’OPCVM peut, après avis favorable du commissaire aux comptes, proposer leur modification. Cette dernière devient effective après son approbation par l’AMMC et doit être transmise sans délai au dépositaire.
+
+Paragraphe 1. Modalités applicables à l’évaluation des titres de capital
+
+Article II.2.29
+
+Les actions cotées à la Bourse des valeurs sont évaluées à leur dernier cours coté sur le marché central. Lorsque la valeur est réservée à la hausse ou à la baisse, le cours de référence donné par la Bourse des valeurs est retenu pour l’évaluation.
+
+Article II.2.30
+
+[Supprimé]
+
+Article II.2.31
+
+Les parts ou actions d’OPCVM sont évaluées à leur dernière valeur liquidative connue, quelle que soit la périodicité de calcul de cette dernière. Les parts ou actions d’OPCR et les parts de FPCT sont évaluées à leur dernière valorisation connue.
+
+Paragraphe 2. Modalités applicables à l’évaluation des titres de créances
+
+Article II.2.32
+
+Les bons du Trésor sont valorisés sur la base de la courbe des taux de référence publiée quotidiennement par Bank Al Maghrib.
+
+Les autres titres de créances sont valorisés sur la base de la même courbe des taux de référence majorés, le cas échéant, d'une prime de risque liée à l'émetteur et aux caractéristiques propres de l’émission.
+
+Article II.2.33
+
+L’évaluation des titres de créances non émis par l’Etat est ajustée par une prime de risque liée à l'émetteur et aux caractéristiques propres de l’émission. En cas de modification de ladite prime, l’OPCVM doit en informer, sans délai :
+
+- l’AMMC, en apportant les justificatifs nécessaires. Au cas où l’AMMC, dans un délai de cinq (5) jours suivant la notification de la modification, considère que cette modification n’est pas justifiée, l’OPCVM devra la rectifier en conséquence ;
+
+- le dépositaire ;
+
+- et le commissaire aux comptes.
+
+La société de gestion doit appliquer cette modification à la valorisation des titres concernés détenus par tous les OPCVM qu’elle gère.
+
+Article II.2.34
+
+Les modalités pratiques de valorisation des titres de créances sont définies à l’annexe II.2.N de la présente circulaire.
+
+La valorisation des titres de créances, dont les modalités pratiques de valorisation ne sont pas définies à l’annexe II.2.N, est réalisée par une méthode financière reconnue. Ladite méthode est soumise à l’avis de l’AMMC.
+
+Paragraphe 3. Investissement dans les « autres valeurs »
+
+Article II.2.35
+
+Lorsqu’un OPCVM envisage de détenir dans ses actifs des valeurs autres que celles listées par l’article 78 du Dahir portant loi n° 1-93-213 précité, il doit au préalable obtenir l’accord de l’AMMC sur la nature de ces valeurs. A cet effet, il transmet à l’AMMC un descriptif de la valeur, indiquant notamment :
+
+- ses caractéristiques financières ;
+
+- ses caractéristiques juridiques ;
+
+- les engagements immédiats ou futurs relatifs à cette valeur ;
+
+- les risques inhérents à cette valeur ;
+
+- le mode de comptabilisation (notamment la norme comptable applicable en la matière) et de valorisation de cette valeur. L’AMMC dispose d’un délai de cinq (5) jours pour donner son accord sur la détention par l’OPCVM de ladite valeur. Elle peut demander à l’OPCVM tout complément d’information qui lui serait nécessaire pour apprécier la valeur proposée. En cas de non réponse dans le délai de cinq (5) jours, la réponse de l’AMMC est réputée négative.
+
+Lorsque l’AMMC donne son accord sur la détention de ladite valeur, son mode de comptabilisation et de valorisation doit être transmis sans délai au dépositaire.
+
+Les dépôts pour une durée de plus de deux (2) ans effectués auprès des établissements de crédit marocains ou étrangers sont considérés comme un actif relevant de la catégorie des « autres valeurs».
+
+Sous-section 3. Modalités pratiques
+
+applicables aux placements en devises
+
+Article II.2.36
+
+En application des dispositions prévues par la circulaire de l’Office des changes n° 1721, du 1er août 2007, relative aux opérations de placements en devises à l’étranger, tout OPCVM, quelle que soit sa classe, est autorisé à faire des placements à l’étranger dans la limite de dix pourcent (10%) de la valeur de ses actifs.
+
+Les opérations de placements en devises par un OPCVM doivent être effectuées dans les pays membres de l’Organisation de Coopération et de Développement Economique (OCDE) et/ou les pays membres de l’Union Européenne (UE) et/ou dans les pays de l’Union du Maghreb Arabe (UMA).
+
+La nature des placements à effectuer à l'étranger ainsi que les modalités et conditions y afférentes sont arrêtées dans la présente sous- section.
+
+Paragraphe 1. Réalisation des placements à l’étranger
+
+Sous-paragraphe 1.1. Nature des placements autorisés
+
+Article II.2.37
+
+Pour ses opérations de placements à l’étranger, l’OPCVM est autorisé à investir dans les produits financiers suivants :
+
+- les dettes souveraines des pays membres de l’OCDE, UE et UMA ;
+
+- les titres de capital cotés, en spot, en bourse ou sur tout marché réglementé ;
+
+- les titres de créances dont la notation équivalente en Standard and Poor’s (S&P) est au minimum A+;Les dépôts effectués chez des banques étrangères dont la notation financière équivalente en S&P est :
+
+▪ entre AA- et AAA pour le moyen et long terme ;
+
+▪ A-1+ pour le court terme ;
+
+- les parts ou actions d’OPC agréés par l’Autorité de marché.
+
+Article II.2.38
+
+Les émetteurs marocains ne sont pas soumis aux conditions visées à l’article II.2.37 ci-dessus.
+
+Article II.2.39
+
+Dans le cadre de la gestion de sa position en actifs libellés en devises, la société de gestion peut avoir recours aux instruments de couverture des risques de change.
+
+Sous-paragraphe 1.2. Règles d’évaluation
+
+Article II.2.40
+
+Les actions cotées sont évaluées à leurs derniers cours de clôture connus sur le marché où elles sont négociées.
+
+Article II.2.41
+
+Les titres de créances sont évalués conformément aux règles et méthodes en vigueur dans leur pays d’émission.
+
+Article II.2.42
+
+Les parts ou actions d’OPCVM sont évaluées à leur dernière valorisation connue lorsque la périodicité de calcul de cette dernière est quotidienne ou hebdomadaire. Pour les OPCVM étrangers qui valorisent avec des périodicités dépassant une semaine, la société de gestion marocaine s’assure de la cohérence de la valorisation retenue pour l’OPCVM étranger lors de l’établissement de la valeur liquidative de l’OPCVM qu’elle gère.
+
+Article II.2.43
+
+Les dépôts sont évalués à la valeur contractuelle, déterminée en fonction des conditions fixées dans le contrat.
+
+Article II.2.44
+
+Les valeurs dont le cours n’a pas été constaté le jour de l’évaluation sont évaluées conformément aux règles et méthodes en vigueur dans leur pays d’émission.
+
+Article II.2.45
+
+L’OPCVM doit préciser dans ses documents comptables, au niveau de l’état des informations complémentaires (ETIC), les modalités fixées en matière de cours de référence retenu pour la valorisation des instruments financiers étrangers (heure de cotation par zone géographique, source…).
+
+Article II.2.46
+
+Le cours de change de valorisation des instruments financiers étrangers doit être le dernier cours de clôture MID, calculé comme la moyenne du cours de clôture ASK et du cours de clôture BID affichés par Bank Al-Maghrib.
+
+Article II.2.47
+
+Dans le cas où le placement a été effectué moyennant une devise non cotée par Bank Al Maghrib, la valorisation de l'instrument est faite en utilisant les cours croisés (cross) MID, tel que défini à l’article II.2.46, avec le dollar américain ou l'Euro.
+
+Article II.2.48
+
+Toutes les modalités fixées par l'OPCVM pour la valorisation des produits financiers étrangers doivent être utilisées de manière permanente.
+
+Sous-paragraphe 1.3. Règles prudentielles
+
+Article II.2.49
+
+La somme des soldes créditeurs de l’ensemble des comptes en devises étrangères ouverts au nom d’un même OPCVM, majoré de la valeur en portefeuille des titres libellés en devises étrangères déjà acquis, ne peut dépasser la limite de 10% de l’actif net dudit OPCVM.
+
+Article II.2.50
+
+Lesdits comptes en devises étrangères peuvent être débités pour des opérations d’achat de titres libellés en devises, d’achat de Dirhams ou d’autres devises. Ils peuvent également être débités des règlements relatifs aux instruments de couverture contre les risques de change, de taux ou de prix acquis.
+
+Les comptes ouverts ne doivent pas enregistrer de position débitrice.
+
+Article II.2.51
+
+Les montants non utilisés dans le cadre des placements envisagés par les OPCVM doivent être cédés sur le marché des changes dans un délai n’excédant pas dix (10) jours à compter de la date de leur versement dans lesdits comptes, à l’exception des soultes résultant des opérations de placements en devises et ce, dans la limite de la contre-valeur d’un montant de cent mille (100.000) Dirhams par compte en devises ouvert au nom de l’OPCVM. Ce dernier ne peut disposer que d’un seul compte ouvert par devise.
+
+Toutefois, au cas où le montant de la soulte n’est pas utilisé au cours d’un délai de deux mois à compter de la date de la dernière opération de placement en devises sur le marché international des capitaux, il doit être cédé sur le marché des changes.
+
+Article II.2.52
+
+Toutes les règles prudentielles auxquelles sont soumis les OPCVM marocains restent applicables à l’investissement à l’étranger.
+
+Paragraphe 2. Conservation des placements à l’étranger
+
+Sous-paragraphe 2.1. Règles relatives à la tenue de comptes
+
+Article II.2.53
+
+La conservation des actifs de l’OPCVM investis à l’étranger est faite dans un compte ouvert par l’établissement dépositaire dudit OPCVM auprès d’un teneur de comptes étranger, établi dans le pays dans lequel le placement est réalisé, dûment habilité à cet effet par les autorités compétentes en la matière et affilié auprès d’un ou plusieurs dépositaires centraux. Ce compte titres fait l’objet d’une convention précisant les droits et obligations de l’établissement dépositaire et du teneur de comptes étranger.
+
+Article II.2.54
+
+Le compte titres visé à l’article II.2.53 ci-dessus doit être rattaché à un ou plusieurs comptes espèces ouverts au nom du même établissement dépositaire auprès du même teneur de comptes étranger. Ce compte titres ne peut recevoir les avoirs propres de l’établissement dépositaire.
+
+Article II.2.55
+
+Lorsqu’il n’est pas en mesure d’ouvrir des comptes titres à l’étranger, l’établissement dépositaire peut le faire par l’intermédiaire d’un teneur de comptes marocain. Dans ce cas, l’établissement dépositaire doit convenir avec ce teneur de comptes des informations à lui transmettre pour qu’il puisse exercer sa mission avec diligence.
+
+Article II.2.56
+
+L’établissement dépositaire convient avec les teneurs de comptes étrangers des modalités d’information devant lui permettre d’assurer sa mission avec diligence et ce, en termes de contenu, de fréquence et de délais. Ces informations portent, notamment, sur les avis d’opérations réalisées, le détail des titres inscrits en comptes, les mouvements espèces et les opérations sur titres.
+
+Les modalités d’information, citées à l’alinéa précédent, doivent être prévues dans les conventions d’ouverture de comptes liant l’établissement dépositaire aux teneurs de comptes étrangers.
+
+Article II.2.57
+
+Dès réception de la notification du teneur de comptes étranger, l’établissement dépositaire inscrit, dans ses propres livres et au nom de l’OPCVM, les placements réalisés par ce dernier à l’étranger, les droits y rattachés ainsi que les provisions espèces en devises et ce, concomitamment avec les inscriptions effectuées par les teneurs de comptes étrangers.
+
+Les inscriptions faites par l’établissement dépositaire doivent respecter les normes en matière d’inscription en compte en vigueur dans les pays respectifs où les placements sont réalisés, notamment en ce qui concerne le transfert de propriété, le droit de vote, le droit aux opérations sur titres et le droit à la revente des titres.
+
+L’établissement dépositaire s’assure de la fiabilité de ses propres écritures concernant les placements réalisés par les OPCVM à l’étranger et ce, en les rapprochant au moins une fois par mois avec les relevés fournis par les teneurs de comptes étrangers.
+
+Article II.2.58
+
+La société de gestion doit transmettre de manière immédiate, au(x) dépositaire(s) des OPCVM gérés, tous les engagements hors-bilan conclus à l’occasion des opérations de placement à l’étranger.
+
+Sous-paragraphe 2.2. Règles relatives aux opérations
+
+Article II.2.59
+
+Avant de transmettre un ordre de placement à l’étranger à son intermédiaire, marocain ou étranger, la société de gestion doit observer les diligences nécessaires permettant le bon dénouement de l’opération. Elle s’assure notamment de la précision des références du teneur de comptes étranger au niveau de l’ordre.
+
+Une fois l’opération confirmée par son intermédiaire marocain ou étranger, la société de gestion transmet à l’établissement dépositaire une instruction de règlement livraison en mentionnant, notamment, le numéro de contrat de l’opération à dénouer et les références de l’intermédiaire étranger.
+
+Article II.2.60
+
+En cas de vente ou autre situation de réception de produits, l’établissement dépositaire avise la société de gestion de la réception du montant en devises correspondant auxdits produits.
+
+Article II.2.61
+
+Les délais d’exécution des différentes étapes des opérations de placements à l’étranger doivent être convenus d’un commun accord entre la société de gestion et l’établissement dépositaire, d’une part, et entre ce dernier et les teneurs de comptes étrangers, d’autre part. Ces modalités doivent être précisées dans les conventions liant les différentes parties.
+
+Article II.2.62
+
+Au plus tard le deuxième jour après le calcul de la valeur liquidative, l’établissement dépositaire s’assure de la cohérence des conditions d’exécution de l’opération avec celles du marché.
+
+En cas d’écart, l’établissement dépositaire adresse à la société de gestion une demande de régularisation en avisant le commissaire aux comptes et l’AMMC.
+
+Sous-section 4. Modalités pratiques
+
+d’information applicables aux OPCVM
+
+Article II.2.63
+
+Préalablement à la première souscription, la personne en charge de commercialiser l’OPCVM remet au client une fiche signalétique, mise à jour, le cas échéant. Elle met à la disposition du client, également, les documents suivants :
+
+- la note d’information ;
+
+- les statuts ou le règlement de gestion de l’OPCVM ;
+
+- les derniers rapports semestriel et annuel ;
+
+- le dernier inventaire trimestriel des actifs, certifié par l’établissement dépositaire.
+
+Article II.2.64
+
+A l’issue de chaque opération de souscription ou de rachat, l’établissement dépositaire établit un avis d’opération comportant les mentions minimales suivantes :
+
+- l’identité du porteur de parts ;
+
+- le numéro du compte titres et/ou espèces ;
+
+- l’OPCVM concerné ;
+
+- la date de l’ordre ;
+
+- le type d’opération : souscription ou rachat ;
+
+- la quantité ;
+
+- la valeur liquidative de souscription ou de rachat ;
+
+- le montant brut de l’opération ;
+
+- les commissions appliquées
+
+(commissions de souscription ou de rachat appliquées, en indiquant les droits acquis à l’OPCVM prélevés) ;
+
+- le montant éventuel de la taxe sur les profits de cession de valeurs mobilières (TPCVM), en cas de rachat ;
+
+- la TVA ;
+
+- le montant net de l’opération ;
+
+- la date d’exécution (date de la valeur liquidative d’exécution).
+
+L’avis d’opération est transmis au porteur de parts, soit directement par l’établissement dépositaire, soit à travers la société de gestion et ce, dans les cinq (5) jours qui suivent la date de l’opération.
+
+Article II.2.65
+
+La société de gestion transmet à tout porteur de parts, selon l’échéance prévue dans la note d’information, sans qu’elle puisse dépasser un an, un compte rendu, contenant au minimum :
+
+- une description de l’évolution du marché durant la période considérée ;
+
+- le portefeuille valorisé du client ;
+
+- la ventilation du portefeuille par
+
+OPCVM et par catégorie d’OPCVM ;
+
+- la variation ajustée des valeurs liquidatives des OPCVM détenus dans son portefeuille. La variation doit être ajustée en fonction des opérations sur titres desdits OPCVM, notamment la distribution de dividendes et le regroupement ou la division de titres.
+
+Article II.2.66
+
+En application de l’article 89 du dahir portant loi n° 1-93-213 précité, la société de gestion doit établir un rapport annuel et un rapport semestriel.
+
+Article II.2.67
+
+Le rapport annuel comprend les documents comptables et financiers suivants :
+
+- le bilan, selon le modèle des états I et II du plan comptable des OPCVM ;
+
+- le compte de produits et charges, selon le modèle de l’état III du plan comptable des OPCVM ;
+
+- l'état des soldes de gestion, selon le modèle de l’état IV du plan comptable des OPCVM;
+
+- le rapport de certification du commissaire aux comptes des documents comptables contenus dans le rapport annuel, selon le modèle présenté à l’annexe II.2.O de la présente circulaire ;
+
+- l'inventaire des actifs certifié par le dépositaire, selon les modèles présentés aux annexes II.2.P et II.2.Q ;
+
+- les informations complémentaires :
+
+▪ la ventilation de l’actif, selon le modèle présenté à l’annexe II.2.R ;
+
+▪ la ventilation du passif, selon le modèle présenté à l’annexe II.2.S ;
+
+▪ l’évolution du nombre d'actions ou de parts en circulation et de la valeur liquidative, selon le modèle présenté à l’annexe II.2.T ;
+
+▪ la ventilation des revenus de l'OPCVM par catégorie, selon le modèle présenté à l’annexe II.2.U ;
+
+▪ les plus-ou-moins values réalisées, selon le modèle présenté à l’annexe II.2.V ;
+
+▪ l'affectation du résultat, selon le modèle de l’état C1 de l’ETIC du plan comptable des OPCVM.
+
+Les documents annuels sont clôturés au dernier jour de l'exercice, que ce jour soit ouvré ou férié.
+
+Le rapport annuel comprend également un commentaire sur les activités de l'exercice écoulé. Ce commentaire doit notamment comporter :
+
+- un rappel des orientations de la politique de placement de l'OPCVM ;
+
+- une présentation de l’évolution des résultats de la politique de placement ;
+
+- l’évolution des marchés financiers sur lesquels l’OPCVM a investi.
+
+Article II.2.68
+
+Le rapport semestriel comprend les documents comptables et financiers suivants :
+
+- le bilan, selon le modèle des états I et II du plan comptable des OPCVM ;
+
+- le compte de produits et charges, selon le modèle de l’état III du plan comptable des OPCVM ;
+
+- le rapport de certification du commissaire aux comptes des documents comptables contenus dans le rapport semestriel, selon le modèle présenté à l’annexe II.2.O de la présente circulaire ;
+
+- l'inventaire des actifs certifié par le dépositaire, selon les modèles présentés aux annexes II.2.P et II.2.Q ;
+
+- l'indication des mouvements intervenus dans les actifs de l'OPCVM, selon le modèle présenté à l’annexe II.2.W ;
+
+- les informations complémentaires :
+
+▪ la ventilation de l’actif, selon le modèle présenté à l’annexe II.2.R ;
+
+▪ la ventilation du passif, selon le modèle présenté à l’annexe II.2.S ;
+
+▪ l'évolution du nombre d'actions ou de parts en circulation et de la valeur liquidative selon modèle présenté à l’annexe II.2.T ;
+
+▪ la ventilation des revenus de l'OPCVM selon le modèle présenté à l’annexe II.2.U.
+
+Les documents semestriels sont arrêtés au dernier jour du premier semestre de l'exercice, que ce jour soit ouvré ou férié. Le rapport semestriel comprend également un commentaire sur les activités du semestre écoulé. Ce commentaire doit notamment comporter :
+
+- un rappel des orientations de la politique de placement de l'OPCVM ;
+
+- une présentation de l’évolution des résultats de la politique de placement ;
+
+- l’évolution des marchés financiers sur lesquels l’OPCVM a investi.
+
+Article II.2.69
+
+Le rapport annuel doit être publié dans un journal d’annonces légales au plus tard trois mois après la clôture de l’exercice. En outre, il doit être mis à la disposition des porteurs de parts au siège du gestionnaire de l’OPCVM et auprès du réseau de commercialisation.
+
+Le rapport semestriel doit être publié dans un journal d’annonces légales dans un délai de deux (2) mois à compter de la fin du premier semestre de chaque exercice. Il doit être mis à la disposition des porteurs de parts dans les mêmes conditions que le rapport annuel.
+
+Sous-section 5. Modalités pratiques diverses
+
+Paragraphe 1. Modalités applicables à la comptabilisation des opérations de pension effectuées par les OPCVM
+
+Article II.2.70
+
+Les opérations de pension doivent être comptabilisées par les OPCVM en J+1. La comptabilisation en J+1 s’entend en date d’opération.
+
+Les autres modalités pratiques applicables à la comptabilisation des opérations de pension effectuées par les OPCVM sont fixées à l’annexe II.2.X de la présente circulaire.
+
+Paragraphe 2. Modalités applicables à la commission devant être acquittée par les
+
+OPCVM au profit de l’AMMC
+
+Article II.2.71
+
+En application des dispositions de l’arrêté du ministre des finances et de la privatisation n° 1938-04 fixant le taux et les modalités de calcul et de versement de la commission devant être acquittée par les OPCVM au profit de l’AMMC, ladite commission est calculée sur la base de l’actif net constaté lors de l’établissement de chaque valeur liquidative déduction faite des parts ou actions d’autres OPCVM détenues en portefeuille et gérées par la société de gestion elle-même. L’actif net utilisé est celui calculé avant provisionnement des frais de gestion.
+
+La commission est provisionnée à chaque calcul de valeur liquidative et doit être acquittée à l’AMMC trimestriellement, avant la fin du mois suivant le trimestre au titre duquel elle est due.
+
+TITRE III
+
+GESTION DE PORTEFEUILLES INDIVIDUELS DE
+
+VALEURS MOBILIERES SOUS MANDAT
+
+Chapitre I
+
+Gestion sous mandat par les sociétés de bourse
+
+Article II.3.1
+
+Les dispositions du présent chapitre s’appliquent aux sociétés de bourse agréées pour gérer des portefeuilles de valeurs mobilières en vertu d’un mandat, ci-après désignées « société de gestion de portefeuilles».
+
+Section 1 Entrée en relation avec le client
+
+Article II.3.2
+
+La société de gestion de portefeuilles est tenue de signer une convention de mandat de gestion avec le client.
+
+Préalablement à la signature du mandat de gestion, la société de gestion de portefeuilles s’assure que le client a la capacité juridique et la qualité requise pour agir.
+
+Lorsque le client est une personne morale, la société de gestion de portefeuilles vérifie que le représentant de cette personne morale justifie de la capacité à agir au nom de celle-ci, soit en sa qualité de représentant légal, soit en vertu d’un mandat. Elle exige la production de tout document lui permettant de vérifier l’habilitation ou la désignation du représentant.
+
+Article II.3.3
+
+La convention de mandat de gestion précise les mentions minimales suivantes :
+
+- l’objet du mandat ;
+
+- l’étendue du mandat ;
+
+- les objectifs assignés à la gestion et, le cas échéant, les restrictions applicables aux placements ;
+
+- la rémunération de la société de gestion de portefeuilles, qui ne peut être indexée sur le nombre des transactions réalisées ;
+
+- les obligations et les modalités d’information du client, notamment sur la politique de gestion suivie, les opérations réalisées et les résultats de la gestion ;
+
+- le niveau de perte à partir duquel la société de gestion de portefeuilles doit avertir le client, tel que visé à l’article II.3.6 ci-dessous ;
+
+- les obligations de la société de gestion de portefeuilles et du client ;
+
+- la durée du mandat, ainsi que ses modalités de reconduction et de résiliation ; Le mandat de gestion doit être établi en deux exemplaires. Un exemplaire est remis au client, l’autre est conservé par la société de gestion de portefeuilles dans le dossier du client.
+
+Article II.3.4
+
+La société de gestion de portefeuilles doit agir dans l’intérêt exclusif du client. Elle s’assure, en permanence, de la conformité de la gestion du portefeuille du client aux clauses du mandat et de la conformité des documents transmis, ainsi que de l’exactitude des informations qui y sont contenues.
+
+Article II.3.5
+
+La société de gestion de portefeuilles doit adresser au client, selon une périodicité convenue entre eux et, au moins, au terme de chaque trimestre :
+
+- un journal d’opérations, qui récapitule l’ensemble des opérations réalisées pour le compte du client durant la période considérée ;
+
+- un relevé du portefeuille valorisé. La valorisation des titres cotés doit être faite au dernier cours coté de la période considérée ;
+
+- un compte rendu de gestion faisant ressortir, notamment, l’évolution de l’actif géré, ainsi que les résultats dégagés durant la période écoulée. En cas de perte enregistrée, le compte rendu doit contenir une explication à ce sujet ;
+
+- un relevé des frais de gestion et/ou des commissions prélevés faisant état du type de rémunération perçue par la société de gestion de portefeuilles, de ses modes et périodicité de calcul et de perception, ainsi que de son montant. Les documents précités doivent être transmis au client dans un délai qui ne peut dépasser quinze (15) jours à compter de la date d’arrêté.
+
+Article II.3.6
+
+Sur la base d’une valorisation mensuelle, la société de gestion de portefeuilles avertit le client dès que la position du compte de ce dernier fait apparaître une perte supérieure ou égale à un pourcentage convenu entre les parties et ce, par rapport à la dernière situation qui lui a été adressée.
+
+Section 2 Règles déontologiques
+
+Article II.3.7
+
+La société de gestion de portefeuilles doit exercer ses activités avec diligence, loyauté et dans le respect de la primauté des intérêts de ses clients.
+
+La fréquence des opérations réalisées dans le cadre de la gestion sous mandat doit être motivée par l’intérêt exclusif des clients.
+
+La société de gestion de portefeuilles doit veiller à assurer un traitement équitable entre ses clients.
+
+Article II.3.8
+
+La société de gestion de portefeuilles, ainsi que les membres de son personnel en charge de la gestion des portefeuilles de clients, ci-après désignés « gérants », doivent respecter en permanence la confidentialité des informations recueillies dans le cadre de l’activité de gestion de portefeuilles.
+
+L’accès aux relevés de portefeuilles des clients, ainsi qu’aux informations confidentielles communiquées par ces derniers, doit être réservé à des personnes habilitées à cet effet.
+
+La communication d’informations à des tierces personnes par la société de gestion de portefeuilles concernant les opérations effectuées pour le compte du client doit être spécialement autorisée, au préalable et par écrit, par ce dernier, sauf disposition légale contraire.
+
+Article II.3.9
+
+La société de gestion de portefeuilles ne peut souscrire pour le compte des clients dont elle gère les portefeuilles pour permettre à un émetteur de placer ses titres.
+
+Elle doit s’abstenir de réaliser des opérations pour son propre compte ou pour celui des gérants avec les clients dont ils gèrent les portefeuilles ou entre lesdits clients.
+
+Article II.3.10
+
+Lorsque la société de gestion de portefeuilles contribue à la réalisation d’une opération d’appel public à l’épargne, de fusion, d’absorption ou de toute autre opération susceptible d’avoir un effet sur le cours de la valeur dudit émetteur, elle doit s’abstenir d’acquérir ou de vendre cette valeur pour le compte des clients dont elle gère les portefeuilles, tant que les informations relatives à ladite opération ne sont pas dûment portées à la connaissance du public.
+
+Article II.3.11
+
+Le gérant doit assurer la transparence des opérations qu’il réalise pour son propre compte.
+
+Le gérant qui est en possession d’une information privilégiée sur une personne morale faisant appel public à l’épargne, au sens de l’article 18 du dahir portant loi n° 1-93-212 précité, ne doit pas intervenir sur le titre concerné, ni pour son propre compte, ni pour le compte des clients dont il gère les portefeuilles, avant que l’information ne soit dûment rendue publique.
+
+Article II.3.12
+
+La fonction de gestion sous mandat au sein d’une société de gestion de portefeuilles doit être indépendante des autres fonctions de la société. Le gérant ne peut, ni gérer les comptes de la société, ni réceptionner, ni exécuter des ordres des clients de la société, autres que ceux dont il gère le portefeuille.
+
+Le gérant ne doit solliciter ou accepter des cadeaux ou des avantages de la part de ses clients pouvant porter atteinte à son impartialité ou à son indépendance.
+
+Article II.3.13
+
+Lorsque le gérant agit au nom de plusieurs clients en vertu d’un mandat, il peut passer un ordre unique pour le compte desdits clients. Préalablement à la passation de l’ordre, il définit la méthode de répartition de l’ordre.
+
+A l’issue de l’exécution, le gérant procède à l’allocation des titres selon la méthode de répartition prédéfinie. Lorsque l’ordre a été exécuté partiellement, l’allocation doit être faite au prorata des exécutions.
+
+Lorsque l’exécution est réalisée à des cours différents, le gérant calcule un cours moyen pondéré qui doit être appliqué à l’ensemble des clients.
+
+La société de gestion de portefeuilles doit être, à tout moment, en mesure de justifier la définition au préalable des règles d’affectation de ses ordres de bourse groupés et leur motivation.
+
+Elle tient un registre spécial où elle consigne les ordres groupés donnés et exécutés faisant mention de :
+
+- l’identité des bénéficiaires ;
+
+- la méthode de répartition et sa motivation ;
+
+- et les résultats de l’allocation.

@@ -1,0 +1,38 @@
+"""Assemble les composants à partir d'un fichier YAML."""
+import time, yaml
+from . import corpus
+from .chunkers import CHUNKERS
+from .retrievers import RETRIEVERS
+from .generateur import ABSTENTION, SYSTEME, LLMLocal, citations, construire_prompt
+
+class RAG:
+    def __init__(self, config, tokenizer=None, encodeur=None, llm=None):
+        self.cfg = yaml.safe_load(open(config, encoding="utf-8"))
+        ch, re_, ge = dict(self.cfg["chunker"]), dict(self.cfg["retriever"]), dict(self.cfg["generateur"])
+        if tokenizer is None:
+            from transformers import AutoTokenizer
+            tokenizer = AutoTokenizer.from_pretrained(re_["modele"])
+        self.docs = corpus.charger(self.cfg["corpus"])
+        self.chunks = CHUNKERS[ch.pop("type")](self.docs, tokenizer, **ch)
+        self.top_k = re_["top_k"]
+        self.retriever = RETRIEVERS[re_["type"]](self.chunks, re_["modele"], encodeur)
+        self._llm, self._ge = llm, ge
+
+    def repondre(self, question):
+        if self._llm is None: self._llm = LLMLocal(**self._ge)
+        t0 = time.perf_counter(); passages = self.retriever.chercher(question, self.top_k)
+        t1 = time.perf_counter()
+        rep, entree, sortie = self._llm(SYSTEME, construire_prompt(question, passages))
+        t2 = time.perf_counter(); ok, faux = citations(rep, len(passages))
+        return {"question": question, "reponse": rep, "passages": passages, "citations": ok,
+                "citations_invalides": faux, "abstention": ABSTENTION.lower()[:40] in rep.lower(),
+                "latence_recuperation_s": round(t1 - t0, 3), "latence_generation_s": round(t2 - t1, 3),
+                "tokens_entree": entree, "tokens_sortie": sortie}
+
+def afficher(r):
+    print("QUESTION :", r["question"], "\n\nRÉPONSE :", r["reponse"], "\n\nPASSAGES RÉCUPÉRÉS :")
+    for n, p in enumerate(r["passages"], 1):
+        print(f"  [Doc-{n}] {p['score']:.3f} | {p['statut']:<10} | {p['titre'][:70]} | art. {', '.join(p['articles'][:4])}")
+    print(f"\nLatence : récupération {r['latence_recuperation_s']} s, génération {r['latence_generation_s']} s"
+          f" | tokens : {r['tokens_entree']} + {r['tokens_sortie']}")
+    if r["citations_invalides"]: print("Attention, citations inexistantes :", r["citations_invalides"])

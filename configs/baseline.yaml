@@ -1,0 +1,5 @@
+nom: baseline
+corpus: data/corpus
+chunker: {type: fixe, taille: 400, chevauchement: 50}   # en tokens du modèle d'embedding
+retriever: {type: dense, modele: intfloat/multilingual-e5-base, top_k: 5}
+generateur: {modele: Qwen/Qwen2.5-3B-Instruct, max_tokens: 400}   # décodage glouton (déterministe)
