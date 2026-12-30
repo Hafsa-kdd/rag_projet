@@ -28,12 +28,14 @@ Ne jamais mettre de mot de passe ni de clé d'API dans le code.
 
 | Fichier | Rôle |
 |---|---|
-| `configs/baseline.yaml` | Tous les réglages de l'expérience |
+| `configs/baseline.yaml` | Réglages de la baseline (dense) |
+| `configs/bm25.yaml` | Mêmes réglages, avec BM25 |
 | `src/corpus.py` | Charge les textes, métadonnées et positions d'articles |
 | `src/chunkers.py` | Découpage (taille fixe pour l'instant) |
-| `src/retrievers.py` | Embeddings et recherche FAISS |
+| `src/retrievers.py` | Récupération dense (FAISS) et lexicale (BM25) |
 | `src/generateur.py` | Prompt, LLM, contrôle des citations |
 | `src/pipeline.py` | Assemble le tout et mesure les latences |
+| `notebooks/02_bm25_vs_dense.ipynb` | Compare les deux récupérations sur quelques questions |
 | `tests/test_rag.py` | Tests sans modèle : `python -m tests.test_rag` |
 
 Les modèles de la baseline sont des points de départ : à confirmer avec le classement MTEB.
