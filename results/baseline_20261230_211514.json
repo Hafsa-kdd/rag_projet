@@ -1,0 +1,462 @@
+{
+ "config": {
+  "nom": "baseline",
+  "corpus": "data/corpus",
+  "chunker": {
+   "type": "fixe",
+   "taille": 400,
+   "chevauchement": 50
+  },
+  "retriever": {
+   "type": "dense",
+   "modele": "intfloat/multilingual-e5-base",
+   "top_k": 5
+  },
+  "generateur": {
+   "modele": "Qwen/Qwen2.5-3B-Instruct",
+   "max_tokens": 400
+  }
+ },
+ "commit": "afbe218",
+ "versions": {
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1",
+  "sentence-transformers": "5.7.0",
+  "faiss-cpu": "1.16.1"
+ },
+ "resultats": [
+  {
+   "question": "Quel pourcentage de son actif un OPCVM peut-il détenir en liquidité ?",
+   "reponse": "Un OPCVM peut détenir dans son actif des créances représentatives des opérations de pension qu'il effectue en tant que cessionnaire dans une limite fixée par l'administration, sans que soit explicitement mentionné un seuil de pourcentage maximal en liquidité. Cependant, cela ne répond pas directement à la question posée sur le pourcentage de son actif qu'un OPCVM peut détenir en liquidité. Pour cette information spécifique, nous devons consulter les articles relatifs aux liquidités dans les lois et arrêtés en vigueur. Dans les documents fournis, aucun article ne donne ce pourcentage précis. [Doc-1] et [Doc-2] parlent de créances représentatives des opérations de pension, mais pas de liquidités. [Doc-3] ne concerne pas non plus les liquidités.",
+   "passages": [
+    {
+     "doc_id": "arrete_2541-13_abroge",
+     "titre": "Arrêté n° 2541-13 : composition des actifs des OPCVM",
+     "statut": "abrogé",
+     "remplace_par": "arrete_1665-26",
+     "articles": [
+      "premier",
+      "2"
+     ],
+     "articles_abroges": [],
+     "debut": 1315,
+     "fin": 2805,
+     "texte": "Les autres valeurs qui peuvent être comprises dans les actifs d’un\n\nO.P.C.V.M doivent être détenues dans le respect des règles prévues pour les valeurs mobilières aux articles 2 et 3 ci- dessous.\n\nUn OPCVM peut également détenir à son actif, le montant des créances représentatives des opérations de pension qu’il effectue en tant que cessionnaire. Ces créances ne peuvent représenter plus de cent pour cent\n\n(100%) de ses actifs.\n\nL’exposition de l’OPCVM au risque de contrepartie sur un même contractant résultant des opérations de pension susvisées est limitée à vingt pour cent (20%) de ses actifs.\n\nUn OPCVM peut également effectuer des opérations de prêt de titres dans une limite de dix pour cent (10%) de ses actifs.\n\nCette limite peut être portée à cent pour cent (100%) quand l’emprunteur remet des espèces ou des titres en garantie. Lesdits titres remis en garantie ne doivent pas être émis ou garantis par l’emprunteur ou par une entité appartenant au même groupe de l’emprunteur.\n\nLa valeur de la garantie doit, pendant toute la durée du prêt, être au moins égale à la valeur des titres prêtés.\n\nArticle 2: Pour l'application des dispositions du 1er alinéa de l’article 80 du dahir portant loi n° 1-93-213 du 4 rabii II 1414 (21 septembre 1993) précité, un\n\nOPCVM ne peut employer plus de dix pour cent (10%) de ses actifs en valeurs mobilières d’un même émetteur.\n\nUn OPCVM peut toutefois, porter la limite de dix pour cent (10%) prévue au 1er alinéa ci-dessus à un maximum de",
+     "id": 514,
+     "score": 0.8917214870452881,
+     "rang": 1
+    },
+    {
+     "doc_id": "loi_03-25",
+     "titre": "Loi n° 03-25 relative aux OPCVM",
+     "statut": "en vigueur",
+     "remplace_par": "",
+     "articles": [
+      "56",
+      "57",
+      "58"
+     ],
+     "articles_abroges": [],
+     "debut": 27597,
+     "fin": 29150,
+     "texte": "leurs actifs hors liquidité, en parts ou actions d’« OPCVM actions ».\n\nArticle 57\n\nLes OPCVM obligations peuvent être « à court terme » ou « à moyen et long terme ».\n\nIls doivent placer en permanence :\n\n1) au moins 90% de leurs actifs, hors liquidité, parts ou actions d’OPCVM obligations et créances représentatives des opérations de pension effectuées en tant que cessionnaires, en titres de créances ;\n\n2) ou 100% de leurs actifs, hors liquidité et créances représentatives des opérations de pension effectuées en tant que cessionnaire, en parts ou actions d’OPCVM obligations.\n\nToutefois, les OPCVM « obligations à court terme » ne peuvent détenir ni actions, ni certificats d’investissement, ni droits d’attribution ou de souscription détachés desdits actions ou certificats, ni parts ou actions d’OPCVM actions, ni parts ou actions d’OPCVM participatifs, ni parts ou actions d’OPCVM contractuels, ni parts ou actions d’OPCVM diversifiés.\n\nLes modalités d’application du présent article sont fixées par circulaire de l’AMMC.\n\nArticle 58\n\nLes OPCVM diversifiés doivent placer en permanence :\n\n1) une part de leurs actifs en actions, certificats d’investissement, droits d’attribution ou de souscription détachés desdits actions ou certificats inscrits à la cote de la bourse des valeurs ou sur tout autre marché réglementé ouvert au public, et une autre part desdits actifs en titres de créances dans des limites inférieures aux seuils prévus aux 1) des articles 56 et 57 ci-dessus ;\n\n2) ou 100% de leurs actifs, hors liquidité et créances représent",
+     "id": 20,
+     "score": 0.8909142017364502,
+     "rang": 2
+    },
+    {
+     "doc_id": "loi_03-25",
+     "titre": "Loi n° 03-25 relative aux OPCVM",
+     "statut": "en vigueur",
+     "remplace_par": "",
+     "articles": [
+      "60",
+      "61",
+      "62"
+     ],
+     "articles_abroges": [],
+     "debut": 30310,
+     "fin": 31841,
+     "texte": "la durée de détention des parts ou actions de l’OPCVM.\n\nArticle 61\n\nLes « OPCVM participatifs » placent en permanence :\n\n1) 100% de leurs actifs, hors liquidité et parts ou actions d’ «OPCVM participatifs» en certificats de sukuk, dépôts d’investissement, ou actions cotées en Bourse des valeurs émises par des sociétés dont l’activité, l’actif et le passif répondent à des critères fixés par l’administration sur proposition de l’AMMC après avis conforme du Conseil supérieur des Ouléma régi par le dahir n° 1-03-300 du 2 rabii I 1425 (22 avril 2004) portant réorganisation des conseils des ouléma ;\n\n2) ou 100% de leurs actifs, hors liquidité en parts ou actions d’«OPCVM participatifs».\n\nChapitre III\n\nDes règles prudentielles\n\nArticle 62\n\nUn OPCVM ne peut détenir en instruments financiers d’un même émetteur plus d’un pourcentage fixé par l’administration sur proposition de l’AMMC sans excéder un taux de 20% de son actif. Ce taux peut atteindre 100% lorsque ces instruments financiers sont émis ou garantis par l’Etat.\n\nToutefois, lorsque la stratégie d’investissement d’un OPCVM prévoit de reproduire la composition d’un indice d’actions ou d’un indice de titres de créances, il peut détenir dans son actif un pourcentage de 20% en actions ou en titres de créances d’un même émetteur. Ledit pourcentage peut être porté à 35% pour un seul émetteur lorsque ses actions ou titres de créance représentent plus de 20% de la composition de l’indice.\n\nLes modalités d’application du présent article sont fixées par circulaire de l",
+     "id": 22,
+     "score": 0.8884466886520386,
+     "rang": 3
+    },
+    {
+     "doc_id": "arrete_1670-07",
+     "titre": "Arrêté n° 1670-07 : classification des OPCVM",
+     "statut": "en vigueur",
+     "remplace_par": "",
+     "articles": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "articles_abroges": [],
+     "debut": 1344,
+     "fin": 2800,
+     "texte": "ités, en titres d' « OPCVM actions », est classé dans la catégorie « OPCVM actions».\n\nArticle 3\n\nLes « OPCVM obligations » sont en permanence investis à hauteur de 90% au moins de leurs actifs, hors titres d' «OPCVM obligations », créances représentatives des opérations de pension qu'ils effectuent en tant que cessionnaires et liquidités, en titres de créances.\n\nUn OPCVM investi à hauteur de 100% de ses actifs, hors créances représentatives des opérations de pension qu'il effectue en tant que cessionnaire et liquidités, en titres d' « OPCVM obligations », est classé dans la catégorie « OPCVM obligations ».\n\nArticle 4\n\nLes « OPCVM monétaires » sont ceux dont la totalité de l'actif, hors titres d'«OPCVM monétaires», créances représentatives des opérations de pension qu'ils effectuent en tant que cessionnaires et liquidités, est en permanence investi en titres de créances.\n\nDe plus, au moins 50% de l'actif susvisé est en permanence investi en titres de créances de durée initiale ou résiduelle inférieure à un an.\n\nUn OPCVM investi à hauteur de 100% de ses actifs, hors créances représentatives des opérations de pension qu'il effectue en tant que cessionnaire et liquidités, en titres d' « OPCVM monétaires », est classé dans la catégorie « OPCVM monétaires ».\n\nArticle 5\n\nLes « OPCVM contractuels » sont les OPCVM dont l'engagement de l'établissement de gestion du fonds commun de placement ou de la société d'investissement à capital variable",
+     "id": 85,
+     "score": 0.8872676491737366,
+     "rang": 4
+    },
+    {
+     "doc_id": "loi_03-25",
+     "titre": "Loi n° 03-25 relative aux OPCVM",
+     "statut": "en vigueur",
+     "remplace_par": "",
+     "articles": [
+      "62",
+      "63",
+      "64",
+      "65",
+      "66"
+     ],
+     "articles_abroges": [],
+     "debut": 31626,
+     "fin": 33139,
+     "texte": "être porté à 35% pour un seul émetteur lorsque ses actions ou titres de créance représentent plus de 20% de la composition de l’indice.\n\nLes modalités d’application du présent article sont fixées par circulaire de l’AMMC.\n\nArticle 63\n\nUn OPCVM ne peut détenir dans son actif plus d’un pourcentage fixé par l’administration sur proposition de l’AMMC, des titres émis par les FPCT, les OPCC et les OPCI, sans excéder un taux de 20%.\n\nToutefois, un OPCVM participatif peut détenir dans son actif 100% en certificats de sukuk.\n\nArticle 64\n\nUn OPCVM ne peut détenir plus d’un pourcentage fixé par l’administration sur proposition de l’AMMC sans excéder un seuil de 20% de chacun des instruments financiers suivants :\n\n1) les titres de capital cotés en Bourse des valeurs émis par un même émetteur ;\n\n2) les titres de créances émis par un même émetteur ;\n\n3) les parts ou actions émises par un même OPCVM ;\n\n4) les titres émis par un même fonds de placements collectifs en titrisation ;\n\n5) les titres émis par un même organisme de placement collectif en capital ;\n\n6) les titres émis par un même organisme de placement collectif immobilier.\n\nArticle 65\n\nUn OPCVM ne peut détenir en liquidité plus d’un pourcentage de son actif fixé par l’administration sur proposition de l’AMMC. Ledit pourcentage ne peut excéder un seuil de 20%.\n\nArticle 66\n\nUn OPCVM peut détenir dans son actif des créances représentatives des opérations de pension qu’il effectue en tant que cessionnaire dans une limite fixée par l’administration",
+     "id": 23,
+     "score": 0.8872288465499878,
+     "rang": 5
+    }
+   ],
+   "citations": [
+    1,
+    2,
+    3
+   ],
+   "citations_invalides": [],
+   "abstention": false,
+   "latence_recuperation_s": 0.044,
+   "latence_generation_s": 9.934,
+   "tokens_entree": 2574,
+   "tokens_sortie": 186
+  },
+  {
+   "question": "Quel est le capital minimum d'une SICAV lors de sa constitution ?",
+   "reponse": "[Doc-1] stipule que le capital minimum de la SICAV lors de sa constitution est de 5 millions de dirhams.",
+   "passages": [
+    {
+     "doc_id": "decret_2-25-1062",
+     "titre": "Décret n° 2-25-1062 pris pour l'application de la loi n° 03-25",
+     "statut": "en vigueur",
+     "remplace_par": "",
+     "articles": [
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "articles_abroges": [],
+     "debut": 1179,
+     "fin": 2073,
+     "texte": "sur proposition de l’AMMC, le montant minimum du capital de la SICAV lors de sa constitution, est de cinq (5) millions de dirhams.\n\nArticle 4\n\nEn application des dispositions de l’article 73 de la loi précitée n° 03-25, les règles comptables des OPCVM, ainsi que toute modification y afférente, sont approuvées par arrêté de l’autorité gouvernementale chargée des finances, après avis du conseil national de la comptabilité.\n\nArticle 5\n\nEn application des dispositions de l’article 173 de la loi précitée n° 03-25, les statuts de l’ Association des Sociétés de Gestion des OPCVM et Fonds d’Investissement Marocains, ainsi que toute modification y afférente, sont approuvés par arrêté de l’autorité gouvernementale chargée des finances, après avis de l’AMMC.\n\nArticle 6\n\nLa ministre de l’économie et des finances est chargée de l’exécution du présent décret qui sera publié au Bulletin officiel.",
+     "id": 77,
+     "score": 0.8908168077468872,
+     "rang": 1
+    },
+    {
+     "doc_id": "loi_03-25",
+     "titre": "Loi n° 03-25 relative aux OPCVM",
+     "statut": "en vigueur",
+     "remplace_par": "",
+     "articles": [
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34"
+     ],
+     "articles_abroges": [],
+     "debut": 16511,
+     "fin": 18070,
+     "texte": "à 5 millions de DH. Le montant du capital d’une S.I.C.A.V. est égal à tout moment à la valeur de son actif net diminuée des sommes distribuables prévues à l’article 75 ci-dessous.\n\nL’actif de la SICAV est constitué d’un portefeuille d’instruments financiers et de liquidité.\n\nArticle 29\n\nPar dérogation aux dispositions des articles 4, 6, du 2ème paragraphe de l’article 17 et du deuxième alinéa de l’article 19, des articles 20 à 22, du 2ème alinéa de l’article 23, des articles 24 à 26, 33 à 35, des articles 41 bis, 44, 45, 47, 67, 67 bis, 67 ter, 70, 106 bis, 110, 111, 121 et du 2ème alinéa de l’article 330 de la loi n° 17-95 précitée, les SICAV sont soumises aux dispositions des articles 30 à 38 ci-après.\n\nArticle 30\n\nLes actions de la SICAV doivent être intégralement libérées dès leur souscription. Elles sont obligatoirement nominatives.\n\nL’augmentation de capital par émission de nouvelles actions ne donne aux actionnaires aucun droit préférentiel de souscription.\n\nArticle 31\n\nLes variations de capital se font à tout moment et de plein droit, sous réserve des dispositions de l’article 144 ci-dessous et conformément aux statuts de la SICAV.\n\nArticle 32\n\nLa durée du mandat des premiers membres du conseil d’administration ne peut excéder trois (3) ans.\n\nArticle 33\n\nLe ou les premiers commissaires aux comptes doivent être nommés pour les trois (3) premiers exercices dans les statuts.\n\nArticle 34\n\nL’assemblée générale ordinaire annuelle doit se réunir dans les cinq (5) mois suivant la date de clôture de l’exercice. Elle peut se tenir sans",
+     "id": 12,
+     "score": 0.8801064491271973,
+     "rang": 2
+    },
+    {
+     "doc_id": "decret_2-25-1062",
+     "titre": "Décret n° 2-25-1062 pris pour l'application de la loi n° 03-25",
+     "statut": "en vigueur",
+     "remplace_par": "",
+     "articles": [
+      "préambule",
+      "premier",
+      "2",
+      "3",
+      "4"
+     ],
+     "articles_abroges": [],
+     "debut": 0,
+     "fin": 1387,
+     "texte": "Décret n° 2-25-1062 du 14 chaoual 1447 (2 avril 2026) pris pour l’application de la loi n°03-25 relative aux organismes de placement collectif en valeurs mobilières « OPCVM » LE CHEF DU GOUVERNEMENT,\n\nVu la loi n° 03-25 relative aux organismes de placement collectif en valeurs mobilières, promulguée par le dahir n° 1-25-64 du 22 joumada I 1447 (14 novembre 2025), notamment ses articles 20, 28, 43, 44, 51, 61, 62, 63, 64, 65, 66, 67, 68, 70, 71, 73, 97, 115, 116, 136, 137, 147, 154, 173 et 188 ;\n\nAprès délibération en Conseil du gouvernement, réuni le 22 ramadan 1447 (12 mars 2026),\n\nDÉCRÈTE :\n\nArticle Premier\n\nL’administration visée aux articles 43, 44, 51, 61, 62, 63, 64, 65, 66, 67, 68, 70, 71, 97, 115, 116, 136, 137, 147, 154 et 188 de la loi susvisée n° 03-25, est l’autorité gouvernementale chargée des finances.\n\nArticle 2\n\nEn application des dispositions de l’article 20 de la loi précitée n° 03-25, et sur proposition de l'AMMC, le montant minimum initial des apports des copropriétaires constituant un FCP ou l’un de ses compartiments, est d’un (1) million de dirhams.\n\nArticle 3\n\nEn application des dispositions de l’article 28 de la loi précitée n° 03-25 et sur proposition de l’AMMC, le montant minimum du capital de la SICAV lors de sa constitution, est de cinq (5) millions de dirhams.\n\nArticle 4\n\nEn application des dispositions de l’article 73 de la loi précité",
+     "id": 76,
+     "score": 0.8743781447410583,
+     "rang": 3
+    },
+    {
+     "doc_id": "loi_03-25",
+     "titre": "Loi n° 03-25 relative aux OPCVM",
+     "statut": "en vigueur",
+     "remplace_par": "",
+     "articles": [
+      "26",
+      "27",
+      "28"
+     ],
+     "articles_abroges": [],
+     "debut": 15095,
+     "fin": 16675,
+     "texte": "d’une copie de la décision d’agrément du FCP ;\n\n- d’une attestation du dépôt des premiers apports du FCP, délivrée par l’établissement dépositaire. Lorsque le FCP est composé de compartiments, l’établissement dépositaire établit une attestation de dépôt pour chaque compartiment.\n\n2) à la publication d’un avis dans un journal d’annonces légales selon un modèle-type fixé par circulaire de l’AMMC.\n\nLa société de gestion doit communiquer à l’AMMC dans un délai de dix (10) jours ouvrables à compter de la date de publication dudit avis, une copie des documents prévus aux paragraphes 1) et 2) ci-dessus.\n\nArticle 27\n\nToute personne peut consulter les documents visés à l’article 26 ci-dessus déposés au greffe du tribunal de commerce du lieu du siège social de la société de gestion du FCP ou s’en faire délivrer un extrait, à ses frais, par le greffier.\n\nChapitre III\n\nDe la SICAV\n\nArticle 28\n\nLa SICAV est constituée sous forme de société anonyme à capital variable soumise aux dispositions du dahir du 17 hija 1340 ( 11 août 1922) relatif aux sociétés de capitaux, aux dispositions de la loi n° 17-95 relative aux sociétés anonymes et aux dispositions de la présente loi et dont les actions sont émises et rachetées à tout moment sur ordre de tout souscripteur ou actionnaire.\n\nLe montant du capital de la SICAV lors de sa constitution, est fixé par l’administration sur proposition de l’AMMC sans être inférieur à 5 millions de DH. Le montant du capital d’une S.I.C.A.V. est égal à tout moment à la valeur de son actif net diminuée des sommes distribuables prévues à l’article",
+     "id": 11,
+     "score": 0.8743229508399963,
+     "rang": 4
+    },
+    {
+     "doc_id": "dahir_1-93-213_abroge",
+     "titre": "Dahir portant loi n° 1-93-213 relatif aux OPCVM",
+     "statut": "abrogé",
+     "remplace_par": "loi_03-25",
+     "articles": [
+      "15",
+      "16"
+     ],
+     "articles_abroges": [],
+     "debut": 6546,
+     "fin": 8098,
+     "texte": "TITUTION DES O.P.C.V.M.\n\nChapitre premier : Constitution des S.I.C.A.V.\n\nArticle 15 : Toute S.I.C.A.V. ne peut être constituée que si le projet de ses statuts a été préalablement agréé par le Conseil déontologique des valeurs mobilières (CDVM) institué par le dahir portant loi n° 1- 93- 212 du 4 rabii II 1414 (21 septembre 1993) relatif au Conseil Déontologique des Valeurs Mobilières et aux informations exigées des personnes morales faisant appel public à l’épargne tel que modifié ou complété. .\n\nArticle 16 : Le projet des statuts des S.I.C.A.V. doit être établi par les fondateurs de celles- ci, conformément aux dispositions du présent dahir portant loi et de la législation applicable aux statuts des sociétés anonymes à capital variable dont les dispositions ne dérogent pas à celles du présent texte.\n\nLe projet des statuts comporte au moins les indications suivantes :\n\n- la dénomination et la durée de la S.I.C.A.V. ainsi que la dénomination de l’établissement dépositaire ; -la catégorie d’OPCVM pour laquelle les fondateurs de la SICAV ont opté ; -la stratégie d’investissement de la SICAV ;\n\n- la consistance des apports constituant le capital social initial, qui doit être intégralement souscrit et dont le montant ne peut être inférieur au minimum fixé conformément aux dispositions de l' article 31 du présent dahir portant loi ;\n\n- les noms des premiers administrateurs et la durée de leur mandat, qui ne peut excéder trois ans;\n\n- la politique d’investissement, notamment les buts spécifiques qu'elle vise et les critères dont elle",
+     "id": 463,
+     "score": 0.8733475208282471,
+     "rang": 5
+    }
+   ],
+   "citations": [
+    1
+   ],
+   "citations_invalides": [],
+   "abstention": false,
+   "latence_recuperation_s": 0.015,
+   "latence_generation_s": 2.232,
+   "tokens_entree": 2692,
+   "tokens_sortie": 31
+  },
+  {
+   "question": "Combien de porteurs de parts un OPCVM dédié peut-il avoir au maximum ?",
+   "reponse": "Un OPCVM dédié peut avoir au maximum 20 porteurs de parts ou actions. Cela est stipulé explicitement dans l'article 111 de la loi n° 03-25 relative aux OPCVM.",
+   "passages": [
+    {
+     "doc_id": "loi_03-25",
+     "titre": "Loi n° 03-25 relative aux OPCVM",
+     "statut": "en vigueur",
+     "remplace_par": "",
+     "articles": [
+      "155",
+      "156",
+      "157"
+     ],
+     "articles_abroges": [],
+     "debut": 74502,
+     "fin": 76053,
+     "texte": "sur chaque instrument financier de l’actif de l’OPCVM au prorata de la quote-part du porteur de parts ou actionnaire concerné. Lorsque ladite quote-part ne permet pas d’obtenir un nombre entier d’instruments financiers, le reliquat peut être versé en certains instruments financiers après l’accord, écrit et signé de l’ensemble des porteurs de parts ou actionnaires.\n\nArticle 156\n\nLa société de gestion peut procéder à titre provisoire à la suspension des rachats des parts ou actions de l’OPCVM et l’émission de nouvelles parts ou actions pour une durée maximum de trente (30) jours et en informe sans délai l’AMMC et tous les porteurs de parts ou actionnaires de l’OPCVM par tout moyen attestant la réception.\n\nPassé ce délai et lorsque l’un des cas qui ne permet pas l’exécution des ordres de rachats de parts ou actions de l’OPCVM prévus au premier alinéa de l’article 153 ci-dessus demeure, la société de gestion peut procéder à la scission de l’OPCVM conformément aux articles 157 à 161 ci-dessous.\n\nArticle 157\n\nPar dérogation aux dispositions du titre III de la deuxième partie de la présente loi et lorsque la cession de certains actifs de l’OPCVM n’est pas dans l’intérêt des porteurs de parts ou actionnaires, l’OPCVM peut être scindé en deux OPCVM, afin de permettre à la société de gestion dans les cas prévus au premier alinéa de l’article 153 ci-dessus, de conserver lesdits actifs dans l’OPCVM de cantonnement et de transférer les autres actifs à un nouvel OPCVM.\n\nChaque porteur de parts ou actionnaire reçoit dans le nouvel OPCVM des",
+     "id": 54,
+     "score": 0.8784885406494141,
+     "rang": 1
+    },
+    {
+     "doc_id": "loi_03-25",
+     "titre": "Loi n° 03-25 relative aux OPCVM",
+     "statut": "en vigueur",
+     "remplace_par": "",
+     "articles": [
+      "110",
+      "111",
+      "112"
+     ],
+     "articles_abroges": [],
+     "debut": 50604,
+     "fin": 52137,
+     "texte": "l’agrément de l’OPCVM nourricier est retiré et il entre en liquidation.\n\nLes porteurs de parts ou actionnaires d’un OPCVM nourricier jouissent des mêmes droits prévus à l’article 84 ci-dessus.\n\nTITRE III\n\nDES OPCVM DÉDIÉS\n\nArticle 111\n\nIl peut être constitué un « OPCVM dédié », qui prend la forme soit d’un FCP soit d’une SICAV, non ouvert au grand public et dédié exclusivement à un nombre maximum de vingt (20) porteurs de parts ou actionnaires.\n\nLors de la constitution, lesdits porteurs de parts ou actionnaires doivent conclure un mandat de gestion avec la société de gestion.\n\nLedit mandat doit prévoir les mentions minimales ci-après :\n\n1) l’objet du mandat ;\n\n2) les missions et responsabilités du mandataire ;\n\n3) la stratégie d’investissement ;\n\n4) les modalités d’information des porteurs de parts ou actionnaires ;\n\n5) les règles d’affectation du résultat ;\n\n6) les modalités de souscription de parts ou actions et leur rachat ;\n\n7) la rémunération de la société de gestion.\n\nArticle 112\n\nPar dérogation au premier alinéa de l’article 44 ci-dessus, l’OPCVM dédié peut ne pas percevoir de commissions minimales.\n\nPar dérogation aux dispositions du deuxième alinéa de l’article 47 ci-dessus, les OPCVM dédiés ne sont pas tenus de publier leur note d’information.\n\nLorsque l’OPCVM dédié, réalise l’une des opérations visées aux articles 77, 78 et 79 ci-dessus suite à la demande de ses porteurs de parts ou actionnaires, les frais desdites opérations peuvent être à la charge de l’OPCVM dédié.\n\nTITRE IV\n\nDES OPCVM À RÈGLES",
+     "id": 37,
+     "score": 0.8758283853530884,
+     "rang": 2
+    },
+    {
+     "doc_id": "loi_03-25",
+     "titre": "Loi n° 03-25 relative aux OPCVM",
+     "statut": "en vigueur",
+     "remplace_par": "",
+     "articles": [
+      "97",
+      "98",
+      "99",
+      "100",
+      "101",
+      "102",
+      "103"
+     ],
+     "articles_abroges": [],
+     "debut": 46697,
+     "fin": 48177,
+     "texte": "diminuée de l’écart prévu au deuxième alinéa du présent article, ou lorsque la cotation desdites parts ou actions est suspendue.\n\nTITRE II\n\nDES OPCVM NOURRICIER ET OPCVM MAÎTRE\n\nArticle 98\n\nUn OPCVM nourricier est un OPCVM agréé conformément aux dispositions de la présente loi et dont :\n\n1) au moins 85% de son actif est placé dans des parts ou actions d’un seul OPCVM ou compartiment, désigné ci-après « OPCVM maître » ;\n\n2) et au plus 15% de son actif est placé en liquidité.\n\nArticle 99\n\nUn OPCVM maître doit avoir au moins un OPCVM nourricier parmi ses porteurs de parts ou actionnaires.\n\nArticle 100\n\nPar dérogation aux dispositions de l’article 64, ci-dessus, un OPCVM nourricier peut détenir jusqu’à 100% des parts ou actions de son OPCVM maître.\n\nArticle 101\n\nL’OPCVM maître ne peut être un OPCVM nourricier et ne peut détenir de parts ou actions d’un OPCVM nourricier.\n\nArticle 102\n\nL’OPCVM maître doit fournir à l’OPCVM nourricier les informations et les documents nécessaires à l’information de ses porteurs de parts ou actionnaires.\n\nA cet effet, l’OPCVM nourricier conclut avec l’OPCVM maître un accord d’échange d’informations et de documents. Les mentions minimales dudit accord et la liste desdits informations et documents sont fixées par circulaire de l’AMMC. Toutefois, lorsque l’OPCVM maître et l’OPCVM nourricier sont gérés par la même société de gestion, ils peuvent se limiter à des procédures internes.\n\nArticle 103\n\nLorsqu’un OPCVM maître n’a pas le même",
+     "id": 34,
+     "score": 0.8722745776176453,
+     "rang": 3
+    },
+    {
+     "doc_id": "loi_03-25",
+     "titre": "Loi n° 03-25 relative aux OPCVM",
+     "statut": "en vigueur",
+     "remplace_par": "",
+     "articles": [
+      "75",
+      "76",
+      "77",
+      "78",
+      "79"
+     ],
+     "articles_abroges": [],
+     "debut": 37113,
+     "fin": 38597,
+     "texte": "isation permet d’assurer une répartition équitable du résultat distribuable entre tous les ayants droit. Il est crédité des revenus avancés par les nouveaux souscripteurs et débité des produits incorporés dans le prix versé aux porteurs de part ou actionnaires qui se retirent.\n\nArticle 76\n\nLe versement des sommes distribuables par un OPCVM, est effectué dans un délai maximum de six mois à compter de la date de clôture de chaque exercice dudit OPCVM.\n\nTITRE III DE LA FUSION ET SCISSION DES\n\nOPCVM\n\nArticle 77\n\nLa société de gestion peut procéder à la fusion d’au moins deux OPCVM ou deux compartiments d’OPCVM, pour constituer un nouvel OPCVM ou un nouveau compartiment d’OPCVM auquel elle transfère sans liquidation l’ensemble de leurs actifs et passifs et attribue à leurs porteurs de parts ou actionnaires, des parts ou actions du nouvel OPCVM ou nouveau compartiment.\n\nArticle 78\n\nLa société de gestion peut procéder à la fusion-absorption, par un OPCVM existant ou par un compartiment d’OPCVM existant dénommé ci-dessous « OPCVM absorbeur », d’un OPCVM ou plusieurs OPCVM ou compartiments d’OPCVM existants dénommés ci-dessous « OPCVM absorbé ».\n\nElle transfère sans liquidation l’ensemble de l’actif et passif de l’OPCVM absorbé à l’OPCVM absorbeur et attribue aux porteurs de parts ou actionnaires de l’OPCVM absorbé des parts ou actions dans l’OPCVM absorbeur.\n\nArticle 79\n\nLa société de gestion peut procéder à la scission, d’un OPCVM ou compartiment d’OPCVM, en deux OPC",
+     "id": 27,
+     "score": 0.8639489412307739,
+     "rang": 4
+    },
+    {
+     "doc_id": "loi_03-25",
+     "titre": "Loi n° 03-25 relative aux OPCVM",
+     "statut": "en vigueur",
+     "remplace_par": "",
+     "articles": [
+      "78",
+      "79",
+      "80",
+      "81",
+      "82"
+     ],
+     "articles_abroges": [],
+     "debut": 38428,
+     "fin": 40099,
+     "texte": "PCVM absorbé des parts ou actions dans l’OPCVM absorbeur.\n\nArticle 79\n\nLa société de gestion peut procéder à la scission, d’un OPCVM ou compartiment d’OPCVM, en deux OPCVM ou en deux compartiments distincts dans lesquels chaque porteur de parts ou actionnaire reçoit la même quote-part détenue dans l’OPCVM ou dans le compartiment objet de scission.\n\nArticle 80\n\nLa société de gestion doit élaborer pour procéder à la fusion, fusion-absorption ou scission d’OPCVM un projet qui précise la nature de l’opération, ses objectifs et le cas échéant ses conditions, ainsi que la stratégie d’investissement des OPCVM concernés.\n\nLedit projet est communiqué aux membres du conseil d’administration de la société de gestion concernée et aux commissaires aux comptes de chaque OPCVM concerné, au moins 45 jours avant la date de la tenue du conseil d’administration pour délibérer sur l’opération envisagée.\n\nArticle 81\n\nLes commissaires aux apports doivent établir un rapport sur les conditions de réalisation du projet envisagé, l’évaluation des actifs et la détermination du nombre de parts ou actions de chaque porteur de part ou actionnaire. Ils mettent ledit rapport à la disposition du conseil d’administration de la société de gestion des OPCVM concernés, au moins trente (30) jours avant la date de la tenue de ses réunions.\n\nArticle 82\n\nLe rapport des commissaires aux apports et les informations relatives au projet de fusion, de fusion-absorption ou de scission doivent être mis à la disposition des porteurs de parts ou actionnaires au siège social et sur le site électronique des sociétés de gestion des OPCVM concernés, au plus tard quinze (15) jours avant la date de",
+     "id": 28,
+     "score": 0.8629015684127808,
+     "rang": 5
+    }
+   ],
+   "citations": [],
+   "citations_invalides": [],
+   "abstention": false,
+   "latence_recuperation_s": 0.016,
+   "latence_generation_s": 3.162,
+   "tokens_entree": 2586,
+   "tokens_sortie": 52
+  },
+  {
+   "question": "Quel est le taux directeur actuel de Bank Al-Maghrib ?",
+   "reponse": "Je ne dispose pas de cette information dans les documents fournis.",
+   "passages": [
+    {
+     "doc_id": "arrete_2305-18",
+     "titre": "Arrêté n° 2305-18 pris en application de la loi n° 70-14",
+     "statut": "en vigueur",
+     "remplace_par": "",
+     "articles": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "articles_abroges": [],
+     "debut": 1272,
+     "fin": 2677,
+     "texte": "dits biens.\n\nArticle 3\n\nConformément aux dispositions de l'article 2 de la loi précitée n° 70-14, la valeur liquidative des parts ou actions d'un OPCI visée à l'article 54 de ladite loi est déterminée par la société de gestion en divisant la valeur de l'actif net de l'OPCI par le nombre de parts ou d'action dudit OPCI.\n\nLa valeur liquidative est majorée des commissions de souscription à l'entrée et minorée des commissions de rachat à la sortie.\n\nPour le calcul de la valeur liquidative, les actifs et passifs d'un OPCI, lorsqu'ils sont libellés en devises étrangères, sont évalués au dernier cours de change publié par Bank Al-Maghrib à la date de calcul de ladite valeur. Toutefois, lorsqu'il s'agit des devises étrangères non cotées par Bank Al-Maghrib, lesdits actifs et passifs sont évalués en utilisant les cours croisés avec le dollar américain ou l'euro.\n\nArticle 4\n\nPour les OPCI-RFA, les limites des emprunts prévues au deuxième alinéa de l'article 69 de la loi précitée n° 70-14 sont:\n\n- pour les emprunts, de 60% de la valeur des actifs prévus aux 1), 2), 3) 4) et 5) de l'article 3 de la loi précitée n° 70-14 ;\n\n- pour les emprunts de trésorerie, de 15% de la valeur des actifs prévus aux 6), 7) et 8) de l'article 3 de la loi précitée n° 70-14.\n\nArticle 5\n\nLe taux de la commission annuelle visé à l'article 90 de la loi précitée n° 70-14 devant être acquittée par tout OPCI au profit de",
+     "id": 270,
+     "score": 0.8323676586151123,
+     "rang": 1
+    },
+    {
+     "doc_id": "arrete_2304-95",
+     "titre": "Arrêté n° 2304-95 : évaluation des valeurs des OPCVM",
+     "statut": "en vigueur",
+     "remplace_par": "",
+     "articles": [
+      "préambule",
+      "premier",
+      "2"
+     ],
+     "articles_abroges": [],
+     "debut": 0,
+     "fin": 1570,
+     "texte": "Arrêté n° 2304-95 du 17 rabii II 1416 (13 septembre 1995) fixant les conditions d’évaluation des valeurs apportées à un OPCVM ou détenues par lui\n\n[Version consolidée]\n\nLE MINISTRE DES FINANCES ET DES INVESTISSEMENTS EXTERIEURS,\n\nVu le dahir portant loi n° 1-93-213 du 4 rabii II 1414 (21 septembre 1993) relatif aux organismes de placement collectif en valeurs mobilières, notamment son article 66;\n\nVu l'avis émis par l’autorité marocaine du marché des capitaux en date du 25 août 1995,\n\nARRÊTE\n\nArticle premier\n\nLes valeurs apportées à un organisme de placement collectif en valeurs mobilières ou détenues par lui sont évaluées selon les modalités ci-après:\n\nI- les actions cotées à la Bourse des valeurs sont évaluées à leur dernier cours coté sur le marché central. II- les titres de créances émis par les émetteurs publics ou privés sont évalués sur la base de la courbe des taux de référence des bons du Trésor publiée quotidiennement par Bank Al Maghrib. Les taux de cette courbe sont majorés, le cas échéant, d’une marge tenant compte des caractéristiques intrinsèques de l’émetteur et de la maturité des titres. III- Les actions et parts d'organismes de placement collectif en valeurs mobilières sont évaluées à leur dernière valeur liquidative connue.\n\nArticle 2\n\nL'application des règles d'évaluation énoncées à l'article premier ci-dessus est effectuée sous la responsabilité des dirigeants de la société d'investissement à capital variable ou de ceux de l'établissement de gestion du fonds commun de placement, selon le cas. Les modalités d'application pré",
+     "id": 89,
+     "score": 0.8222817778587341,
+     "rang": 2
+    },
+    {
+     "doc_id": "loi_33-06",
+     "titre": "Loi n° 33-06 relative à la titrisation des actifs (version consolidée)",
+     "statut": "en vigueur",
+     "remplace_par": "",
+     "articles": [
+      "87"
+     ],
+     "articles_abroges": [],
+     "debut": 78261,
+     "fin": 79844,
+     "texte": "Article 87*\n\nSans préjudice des sanctions pénales prévues par le présent titre, l’AMMC peut prononcer une mise en garde, une mise en demeure, un avertissement ou un blâme à l'encontre de l'établissement gestionnaire qui :\n\n- ne se conforme pas aux dispositions de l'article 5 ci-dessus, relatives à la composition de l'actif d'un FPCT ;\n\n- ne se conforme pas aux dispositions de l'article 54 ci-dessus ;\n\n- ne se conforme pas aux dispositions des articles 7-3, 33, 34 et 75 ci-dessus, relatives aux formalités antérieures ou postérieures à la constitution d'un FPCT;\n\n- ne soumet pas au Conseil supérieur des Ouléma le rapport annuel en infraction aux dispositions de l’article 7-5 du présent titre ;\n\n- ne diffuse pas les rapports annuels dans les conditions fixées à l'article 76 du présent titre;\n\n- ne transmet pas à l’AMMC le rapport annuel, conformément aux dispositions de l'article 76 du présent titre ;\n\n- ne se conforme pas aux dispositions de l'article 81 du présent titre, relatives aux règles comptables applicables aux FPCT ;\n\n- ne procède pas au versement de la commission due à l’AMMC, dans les conditions prévues par l'article 112 ci-dessous ;\n\n- en violation des dispositions de l'article 79 du présent titre, ne communique pas à Bank Al Maghrib les informations nécessaires à l'élaboration des statistiques monétaires ;\n\n- ne se conforme pas aux dispositions de l'article 113 ci-dessous, relatives à l'obligation d'adhésion à l'Association des gestionnaires de fonds de titrisation. Lorsque les sanctions disciplinaires prévues ci-dessus sont demeurées sans effet,",
+     "id": 152,
+     "score": 0.8197797536849976,
+     "rang": 3
+    },
+    {
+     "doc_id": "arrete_2173-18",
+     "titre": "Arrêté n° 2173-18 : documents relatifs aux actifs éligibles cédés",
+     "statut": "en vigueur",
+     "remplace_par": "",
+     "articles": [
+      "préambule"
+     ],
+     "articles_abroges": [],
+     "debut": 0,
+     "fin": 1543,
+     "texte": "Arrêté n° 2173-18 du 20 Chaoual 1439 (4 Juillet 2018) fixant les documents et titres représentatifs ou constitutifs des actifs éligibles cédés ou tout document ou écrit y afférent pouvant être fournis à l’établissement gestionnaire et à tout autre organisme dans le cadre des opérations de titrisation, tel que prévu dans l’article 111-2 de la loi n° 33-06 relative à la titrisation des actifs\n\nL’attention du lecteur est attirée sur le fait que seule la version arabe de ce texte a été publiée au Bulletin officiel du Royaume du Maroc, et que sa traduction en langue française, effectuée par les équipes de la Direction Affaires juridiques et Normalisation de l’AMMC, est insérée dans le présent recueil uniquement à des fins documentaires et pédagogiques et ne constitue pas, de ce fait, une traduction officielle.\n\nEn déclinant toute responsabilité quant à la précision de la présente traduction, l’AMMC indique qu’il y a lieu de se reporter à la version arabe de ce texte, telle qu’elle est publiée au Bulletin officiel, laquelle fait seule foi sur le plan juridique et ce, jusqu’à la publication audit Bulletin de la traduction officielle.\n\nLE MINISTRE DE L’ECONOMIE ET DES FINANCES,\n\nVu la loi n° 33-06 relative à la titrisation des actifs promulguée par le dahir n° 1.08.95 du 20 Chaoual 1429 (20 Octobre 2008), telle que modifiée et complétée;\n\nVu le décret n° 2.08.530 du 17 Rejeb 1431 (30 Juin 2010) pris en application de la loi n° 33-06 relative à la titrisation des actifs, tel que modifié et complété, notamment son article 12-4,",
+     "id": 198,
+     "score": 0.8130897283554077,
+     "rang": 4
+    },
+    {
+     "doc_id": "loi_33-06",
+     "titre": "Loi n° 33-06 relative à la titrisation des actifs (version consolidée)",
+     "statut": "en vigueur",
+     "remplace_par": "",
+     "articles": [
+      "76",
+      "77",
+      "78",
+      "79",
+      "80"
+     ],
+     "articles_abroges": [],
+     "debut": 73860,
+     "fin": 75583,
+     "texte": "rapport annuel par exercice pour ledit FPCT ou compartiment.\n\nUne copie de ce rapport doit être adressée à l'administration et à l’AMMC dans des délais fixés par ce dernier.\n\nLe rapport annuel est remis au plus tard trois mois après la clôture de l'exercice. Tout rapport doit contenir le bilan, le compte de produits et charges, l'état des soldes de gestion, l'inventaire des actifs certifié par l'établissement dépositaire, ainsi que d'autres renseignements permettant de connaître l'évolution des actifs du FPCT, et le cas échéant, de chacun de ses compartiments. Le rapport doit faire état également de la situation et l'évolution en matière de recouvrement des sommes dues au titre des actifs éligibles, réalisations de sûretés et pertes sur lesdits actifs éligibles qu’il a acquis.\n\nArticle 77\n\nPréalablement à la diffusion du rapport annuel mentionné à l'article 76 ci-dessus, les documents comptables qu'il contient doivent être certifiés par le commissaire aux comptes.\n\nLes documents comptables contenus dans le rapport annuel doivent être mis à la disposition du commissaire aux comptes au plus tard trois mois après la clôture de l'exercice.\n\nArticle 78\n\nL’AMMC fixe les modalités selon lesquelles l'établissement gestionnaire procède à la publicité de son activité relative aux FPCT qu'il gère. Elle peut faire modifier à tout moment la présentation et la teneur de tous les documents diffusés par les établissements gestionnaires dans le cadre de l'activité de gestion de FPCT.\n\nArticle 79\n\nL'établissement gestionnaire doit communiquer à Bank Al-Maghrib les informations nécessaires à l'élaboration des statistiques monétaires.\n\nSection II Des obligations comptables\n\nArticle 80\n\nLe règlement de gestion d'un",
+     "id": 149,
+     "score": 0.8114385008811951,
+     "rang": 5
+    }
+   ],
+   "citations": [],
+   "citations_invalides": [],
+   "abstention": true,
+   "latence_recuperation_s": 0.015,
+   "latence_generation_s": 1.516,
+   "tokens_entree": 2702,
+   "tokens_sortie": 14
+  }
+ ]
+}
