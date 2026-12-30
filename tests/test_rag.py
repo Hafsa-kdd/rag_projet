@@ -1,6 +1,7 @@
 """Tests sans téléchargement de modèle : python -m tests.test_rag"""
 import re, zlib, numpy as np
 from src.pipeline import RAG, afficher
+from src.retrievers import mots
 from src.generateur import citations, construire_prompt
 
 def tok(t, **k): return {"offset_mapping": [m.span() for m in re.finditer(r"\w+|[^\w\s]", t)]}
@@ -25,4 +26,10 @@ assert "abrogé (remplacé par arrete_1665-26)" in construire_prompt("?", [ancie
 assert citations("a [Doc-1] b [Doc-7]", 5) == ([1], [7])
 x = r.repondre("Quel est le plafond de liquidité détenue par un OPCVM ?")
 assert len(x["passages"]) == 5 and x["citations"] == [1] and x["citations_invalides"] == [9]
+assert mots("Les liquidités de l’O.P.C.V.M. n° 1665-26") == ["liquidite", "opcvm", "1665-26"]
+b = RAG("configs/bm25.yaml", tok, None, lambda s, p: ("", 0, 0))
+assert [c["texte"] for c in b.chunks] == [c["texte"] for c in r.chunks]  # mêmes chunks : comparaison équitable
+trouves = b.retriever.chercher("arrêté 1665-26 liquidité OPCVM", 5)
+assert "arrete_1665-26" in [p["doc_id"] for p in trouves] and trouves[0]["score"] >= trouves[-1]["score"] > 0
+assert b.retriever.chercher("zzzz", 5) == []
 afficher(x); print(len(r.chunks), "chunks. Tous les tests passent.")

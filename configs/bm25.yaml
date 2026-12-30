@@ -1,0 +1,6 @@
+nom: bm25
+corpus: data/corpus
+# mêmes chunks que baseline.yaml : seule la récupération change
+chunker: {type: fixe, taille: 400, chevauchement: 50, tokenizer: intfloat/multilingual-e5-base}
+retriever: {type: bm25, k1: 1.5, b: 0.75, top_k: 5}
+generateur: {modele: Qwen/Qwen2.5-3B-Instruct, max_tokens: 400}
