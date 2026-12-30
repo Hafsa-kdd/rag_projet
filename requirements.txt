@@ -4,3 +4,4 @@ accelerate
 faiss-cpu
 numpy
 pyyaml
+openpyxl
