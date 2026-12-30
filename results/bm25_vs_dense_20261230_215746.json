@@ -1,0 +1,1097 @@
+{
+ "configs": {
+  "baseline": {
+   "nom": "baseline",
+   "corpus": "data/corpus",
+   "chunker": {
+    "type": "fixe",
+    "taille": 400,
+    "chevauchement": 50
+   },
+   "retriever": {
+    "type": "dense",
+    "modele": "intfloat/multilingual-e5-base",
+    "top_k": 5
+   },
+   "generateur": {
+    "modele": "Qwen/Qwen2.5-3B-Instruct",
+    "max_tokens": 400
+   }
+  },
+  "bm25": {
+   "nom": "bm25",
+   "corpus": "data/corpus",
+   "chunker": {
+    "type": "fixe",
+    "taille": 400,
+    "chevauchement": 50,
+    "tokenizer": "intfloat/multilingual-e5-base"
+   },
+   "retriever": {
+    "type": "bm25",
+    "k1": 1.5,
+    "b": 0.75,
+    "top_k": 5
+   },
+   "generateur": {
+    "modele": "Qwen/Qwen2.5-3B-Instruct",
+    "max_tokens": 400
+   }
+  }
+ },
+ "commit": "da6e7cf",
+ "resultats": [
+  {
+   "question": "Quel pourcentage de son actif un OPCVM peut-il détenir en liquidité ?",
+   "doc_attendu": "arrete_1665-26",
+   "phrase_attendue": "en liquidité plus de 10%",
+   "baseline": {
+    "rang": 8,
+    "top5": [
+     {
+      "rang": 1,
+      "score": 0.8917214870452881,
+      "doc_id": "arrete_2541-13_abroge",
+      "articles": [
+       "premier",
+       "2"
+      ],
+      "statut": "abrogé",
+      "debut": 1315,
+      "fin": 2805
+     },
+     {
+      "rang": 2,
+      "score": 0.8909142017364502,
+      "doc_id": "loi_03-25",
+      "articles": [
+       "56",
+       "57",
+       "58"
+      ],
+      "statut": "en vigueur",
+      "debut": 27597,
+      "fin": 29150
+     },
+     {
+      "rang": 3,
+      "score": 0.8884466886520386,
+      "doc_id": "loi_03-25",
+      "articles": [
+       "60",
+       "61",
+       "62"
+      ],
+      "statut": "en vigueur",
+      "debut": 30310,
+      "fin": 31841
+     },
+     {
+      "rang": 4,
+      "score": 0.8872676491737366,
+      "doc_id": "arrete_1670-07",
+      "articles": [
+       "2",
+       "3",
+       "4",
+       "5"
+      ],
+      "statut": "en vigueur",
+      "debut": 1344,
+      "fin": 2800
+     },
+     {
+      "rang": 5,
+      "score": 0.8872288465499878,
+      "doc_id": "loi_03-25",
+      "articles": [
+       "62",
+       "63",
+       "64",
+       "65",
+       "66"
+      ],
+      "statut": "en vigueur",
+      "debut": 31626,
+      "fin": 33139
+     }
+    ]
+   },
+   "bm25": {
+    "rang": 7,
+    "top5": [
+     {
+      "rang": 1,
+      "score": 18.07901057832343,
+      "doc_id": "loi_03-25",
+      "articles": [
+       "62",
+       "63",
+       "64",
+       "65",
+       "66"
+      ],
+      "statut": "en vigueur",
+      "debut": 31626,
+      "fin": 33139
+     },
+     {
+      "rang": 2,
+      "score": 17.01616494511004,
+      "doc_id": "loi_03-25",
+      "articles": [
+       "60",
+       "61",
+       "62"
+      ],
+      "statut": "en vigueur",
+      "debut": 30310,
+      "fin": 31841
+     },
+     {
+      "rang": 3,
+      "score": 16.463546143489488,
+      "doc_id": "dahir_1-93-213_abroge",
+      "articles": [
+       "78",
+       "79",
+       "80",
+       "81"
+      ],
+      "statut": "abrogé",
+      "debut": 42353,
+      "fin": 43770
+     },
+     {
+      "rang": 4,
+      "score": 12.579445441707495,
+      "doc_id": "loi_03-25",
+      "articles": [
+       "114",
+       "115",
+       "116",
+       "117"
+      ],
+      "statut": "en vigueur",
+      "debut": 53202,
+      "fin": 54743
+     },
+     {
+      "rang": 5,
+      "score": 12.043904145327588,
+      "doc_id": "dahir_1-93-213_abroge",
+      "articles": [
+       "81",
+       "81-1",
+       "81-2",
+       "82",
+       "83",
+       "84"
+      ],
+      "statut": "abrogé",
+      "debut": 43576,
+      "fin": 45119
+     }
+    ]
+   }
+  },
+  {
+   "question": "Quel est le capital minimum d'une SICAV lors de sa constitution ?",
+   "doc_attendu": "decret_2-25-1062",
+   "phrase_attendue": "est de cinq (5) millions",
+   "baseline": {
+    "rang": 1,
+    "top5": [
+     {
+      "rang": 1,
+      "score": 0.8908168077468872,
+      "doc_id": "decret_2-25-1062",
+      "articles": [
+       "3",
+       "4",
+       "5",
+       "6"
+      ],
+      "statut": "en vigueur",
+      "debut": 1179,
+      "fin": 2073
+     },
+     {
+      "rang": 2,
+      "score": 0.8801064491271973,
+      "doc_id": "loi_03-25",
+      "articles": [
+       "28",
+       "29",
+       "30",
+       "31",
+       "32",
+       "33",
+       "34"
+      ],
+      "statut": "en vigueur",
+      "debut": 16511,
+      "fin": 18070
+     },
+     {
+      "rang": 3,
+      "score": 0.8743781447410583,
+      "doc_id": "decret_2-25-1062",
+      "articles": [
+       "préambule",
+       "premier",
+       "2",
+       "3",
+       "4"
+      ],
+      "statut": "en vigueur",
+      "debut": 0,
+      "fin": 1387
+     },
+     {
+      "rang": 4,
+      "score": 0.8743229508399963,
+      "doc_id": "loi_03-25",
+      "articles": [
+       "26",
+       "27",
+       "28"
+      ],
+      "statut": "en vigueur",
+      "debut": 15095,
+      "fin": 16675
+     },
+     {
+      "rang": 5,
+      "score": 0.8733475208282471,
+      "doc_id": "dahir_1-93-213_abroge",
+      "articles": [
+       "15",
+       "16"
+      ],
+      "statut": "abrogé",
+      "debut": 6546,
+      "fin": 8098
+     }
+    ]
+   },
+   "bm25": {
+    "rang": 3,
+    "top5": [
+     {
+      "rang": 1,
+      "score": 11.059780723943689,
+      "doc_id": "dahir_1-93-213_abroge",
+      "articles": [
+       "15",
+       "16"
+      ],
+      "statut": "abrogé",
+      "debut": 6546,
+      "fin": 8098
+     },
+     {
+      "rang": 2,
+      "score": 10.277050693108514,
+      "doc_id": "dahir_1-93-213_abroge",
+      "articles": [
+       "41",
+       "42",
+       "43",
+       "44"
+      ],
+      "statut": "abrogé",
+      "debut": 21483,
+      "fin": 23049
+     },
+     {
+      "rang": 3,
+      "score": 10.269686920997813,
+      "doc_id": "decret_2-25-1062",
+      "articles": [
+       "3",
+       "4",
+       "5",
+       "6"
+      ],
+      "statut": "en vigueur",
+      "debut": 1179,
+      "fin": 2073
+     },
+     {
+      "rang": 4,
+      "score": 9.481039360915144,
+      "doc_id": "dahir_1-93-213_abroge",
+      "articles": [
+       "17",
+       "18",
+       "19"
+      ],
+      "statut": "abrogé",
+      "debut": 9292,
+      "fin": 10899
+     },
+     {
+      "rang": 5,
+      "score": 8.973346052220549,
+      "doc_id": "loi_03-25",
+      "articles": [
+       "143",
+       "144",
+       "145",
+       "146"
+      ],
+      "statut": "en vigueur",
+      "debut": 67294,
+      "fin": 69007
+     }
+    ]
+   }
+  },
+  {
+   "question": "Combien de porteurs de parts un OPCVM dédié peut-il avoir au maximum ?",
+   "doc_attendu": "loi_03-25",
+   "phrase_attendue": "maximum de vingt (20) porteurs",
+   "baseline": {
+    "rang": 2,
+    "top5": [
+     {
+      "rang": 1,
+      "score": 0.8784885406494141,
+      "doc_id": "loi_03-25",
+      "articles": [
+       "155",
+       "156",
+       "157"
+      ],
+      "statut": "en vigueur",
+      "debut": 74502,
+      "fin": 76053
+     },
+     {
+      "rang": 2,
+      "score": 0.8758283853530884,
+      "doc_id": "loi_03-25",
+      "articles": [
+       "110",
+       "111",
+       "112"
+      ],
+      "statut": "en vigueur",
+      "debut": 50604,
+      "fin": 52137
+     },
+     {
+      "rang": 3,
+      "score": 0.8722745776176453,
+      "doc_id": "loi_03-25",
+      "articles": [
+       "97",
+       "98",
+       "99",
+       "100",
+       "101",
+       "102",
+       "103"
+      ],
+      "statut": "en vigueur",
+      "debut": 46697,
+      "fin": 48177
+     },
+     {
+      "rang": 4,
+      "score": 0.8639489412307739,
+      "doc_id": "loi_03-25",
+      "articles": [
+       "75",
+       "76",
+       "77",
+       "78",
+       "79"
+      ],
+      "statut": "en vigueur",
+      "debut": 37113,
+      "fin": 38597
+     },
+     {
+      "rang": 5,
+      "score": 0.8629015684127808,
+      "doc_id": "loi_03-25",
+      "articles": [
+       "78",
+       "79",
+       "80",
+       "81",
+       "82"
+      ],
+      "statut": "en vigueur",
+      "debut": 38428,
+      "fin": 40099
+     }
+    ]
+   },
+   "bm25": {
+    "rang": 1,
+    "top5": [
+     {
+      "rang": 1,
+      "score": 16.66435428479946,
+      "doc_id": "loi_03-25",
+      "articles": [
+       "110",
+       "111",
+       "112"
+      ],
+      "statut": "en vigueur",
+      "debut": 50604,
+      "fin": 52137
+     },
+     {
+      "rang": 2,
+      "score": 12.723621268191772,
+      "doc_id": "loi_03-25",
+      "articles": [
+       "92",
+       "93",
+       "94",
+       "95"
+      ],
+      "statut": "en vigueur",
+      "debut": 43931,
+      "fin": 45489
+     },
+     {
+      "rang": 3,
+      "score": 11.519044776500415,
+      "doc_id": "loi_03-25",
+      "articles": [
+       "116",
+       "117",
+       "118",
+       "119",
+       "120"
+      ],
+      "statut": "en vigueur",
+      "debut": 54575,
+      "fin": 56129
+     },
+     {
+      "rang": 4,
+      "score": 11.423684387936643,
+      "doc_id": "loi_03-25",
+      "articles": [
+       "157",
+       "158"
+      ],
+      "statut": "en vigueur",
+      "debut": 75884,
+      "fin": 77426
+     },
+     {
+      "rang": 5,
+      "score": 10.390861168193236,
+      "doc_id": "loi_03-25",
+      "articles": [
+       "95",
+       "96",
+       "97"
+      ],
+      "statut": "en vigueur",
+      "debut": 45251,
+      "fin": 46873
+     }
+    ]
+   }
+  },
+  {
+   "question": "Quel est le capital social minimum d'une société de gestion d'OPCVM ?",
+   "doc_attendu": "loi_03-25",
+   "phrase_attendue": "ne peut être inférieur à cinq (5) millions de dirhams",
+   "baseline": {
+    "rang": 45,
+    "top5": [
+     {
+      "rang": 1,
+      "score": 0.8718752264976501,
+      "doc_id": "loi_03-25",
+      "articles": [
+       "143",
+       "144",
+       "145",
+       "146"
+      ],
+      "statut": "en vigueur",
+      "debut": 67294,
+      "fin": 69007
+     },
+     {
+      "rang": 2,
+      "score": 0.867538332939148,
+      "doc_id": "decret_2-25-1062",
+      "articles": [
+       "préambule",
+       "premier",
+       "2",
+       "3",
+       "4"
+      ],
+      "statut": "en vigueur",
+      "debut": 0,
+      "fin": 1387
+     },
+     {
+      "rang": 3,
+      "score": 0.8618853092193604,
+      "doc_id": "loi_03-25",
+      "articles": [
+       "116",
+       "117",
+       "118",
+       "119",
+       "120"
+      ],
+      "statut": "en vigueur",
+      "debut": 54575,
+      "fin": 56129
+     },
+     {
+      "rang": 4,
+      "score": 0.8607983589172363,
+      "doc_id": "loi_03-25",
+      "articles": [
+       "préambule",
+       "premier",
+       "2",
+       "3"
+      ],
+      "statut": "en vigueur",
+      "debut": 0,
+      "fin": 1555
+     },
+     {
+      "rang": 5,
+      "score": 0.8580378890037537,
+      "doc_id": "arrete_2898-94",
+      "articles": [
+       "préambule",
+       "premier",
+       "2"
+      ],
+      "statut": "en vigueur",
+      "debut": 0,
+      "fin": 720
+     }
+    ]
+   },
+   "bm25": {
+    "rang": 10,
+    "top5": [
+     {
+      "rang": 1,
+      "score": 11.918802575091771,
+      "doc_id": "loi_03-25",
+      "articles": [
+       "143",
+       "144",
+       "145",
+       "146"
+      ],
+      "statut": "en vigueur",
+      "debut": 67294,
+      "fin": 69007
+     },
+     {
+      "rang": 2,
+      "score": 10.328957761905142,
+      "doc_id": "arrete_2898-94",
+      "articles": [
+       "préambule",
+       "premier",
+       "2"
+      ],
+      "statut": "en vigueur",
+      "debut": 0,
+      "fin": 720
+     },
+     {
+      "rang": 3,
+      "score": 9.407405662608848,
+      "doc_id": "dahir_1-93-213_abroge",
+      "articles": [
+       "15",
+       "16"
+      ],
+      "statut": "abrogé",
+      "debut": 6546,
+      "fin": 8098
+     },
+     {
+      "rang": 4,
+      "score": 9.358288505401104,
+      "doc_id": "loi_41-05",
+      "articles": [
+       "22"
+      ],
+      "statut": "en vigueur",
+      "debut": 29693,
+      "fin": 31331
+     },
+     {
+      "rang": 5,
+      "score": 9.183687054933053,
+      "doc_id": "arrete_2562-10",
+      "articles": [
+       "préambule",
+       "premier",
+       "2"
+      ],
+      "statut": "en vigueur",
+      "debut": 0,
+      "fin": 983
+     }
+    ]
+   }
+  },
+  {
+   "question": "Quel est le délai d'agrément d'un OPCVM ?",
+   "doc_attendu": "loi_03-25",
+   "phrase_attendue": "trente (30) jours ouvrables à compter de la date fixée dans ledit",
+   "baseline": {
+    "rang": 2,
+    "top5": [
+     {
+      "rang": 1,
+      "score": 0.873441219329834,
+      "doc_id": "loi_03-25",
+      "articles": [
+       "107",
+       "108",
+       "109",
+       "110"
+      ],
+      "statut": "en vigueur",
+      "debut": 49324,
+      "fin": 50772
+     },
+     {
+      "rang": 2,
+      "score": 0.870175838470459,
+      "doc_id": "loi_03-25",
+      "articles": [
+       "11",
+       "12",
+       "13",
+       "14",
+       "15"
+      ],
+      "statut": "en vigueur",
+      "debut": 9677,
+      "fin": 11282
+     },
+     {
+      "rang": 3,
+      "score": 0.8683905601501465,
+      "doc_id": "loi_03-25",
+      "articles": [
+       "112",
+       "113",
+       "114"
+      ],
+      "statut": "en vigueur",
+      "debut": 51958,
+      "fin": 53445
+     },
+     {
+      "rang": 4,
+      "score": 0.8663556575775146,
+      "doc_id": "loi_03-25",
+      "articles": [
+       "158",
+       "159",
+       "160",
+       "161"
+      ],
+      "statut": "en vigueur",
+      "debut": 77248,
+      "fin": 78754
+     },
+     {
+      "rang": 5,
+      "score": 0.8653943538665771,
+      "doc_id": "dahir_1-93-213_abroge",
+      "articles": [
+       "111",
+       "112",
+       "113",
+       "114"
+      ],
+      "statut": "abrogé",
+      "debut": 62775,
+      "fin": 64312
+     }
+    ]
+   },
+   "bm25": {
+    "rang": 2,
+    "top5": [
+     {
+      "rang": 1,
+      "score": 6.94976445005466,
+      "doc_id": "loi_03-25",
+      "articles": [
+       "107",
+       "108",
+       "109",
+       "110"
+      ],
+      "statut": "en vigueur",
+      "debut": 49324,
+      "fin": 50772
+     },
+     {
+      "rang": 2,
+      "score": 6.619754336847125,
+      "doc_id": "loi_03-25",
+      "articles": [
+       "11",
+       "12",
+       "13",
+       "14",
+       "15"
+      ],
+      "statut": "en vigueur",
+      "debut": 9677,
+      "fin": 11282
+     },
+     {
+      "rang": 3,
+      "score": 6.533075029529074,
+      "doc_id": "loi_03-25",
+      "articles": [
+       "129",
+       "130",
+       "131"
+      ],
+      "statut": "en vigueur",
+      "debut": 61564,
+      "fin": 63119
+     },
+     {
+      "rang": 4,
+      "score": 6.373466446265821,
+      "doc_id": "loi_03-25",
+      "articles": [
+       "158",
+       "159",
+       "160",
+       "161"
+      ],
+      "statut": "en vigueur",
+      "debut": 77248,
+      "fin": 78754
+     },
+     {
+      "rang": 5,
+      "score": 5.935543004877494,
+      "doc_id": "dahir_1-93-213_abroge",
+      "articles": [
+       "71",
+       "72",
+       "73",
+       "74"
+      ],
+      "statut": "abrogé",
+      "debut": 37255,
+      "fin": 38722
+     }
+    ]
+   }
+  },
+  {
+   "question": "Que prévoit l'article 5 de l'arrêté n° 1665-26 ?",
+   "doc_attendu": "arrete_1665-26",
+   "phrase_attendue": "en liquidité plus de 10%",
+   "baseline": {
+    "rang": 171,
+    "top5": [
+     {
+      "rang": 1,
+      "score": 0.830883264541626,
+      "doc_id": "arrete_96-16",
+      "articles": [
+       "préambule",
+       "premier",
+       "2",
+       "3"
+      ],
+      "statut": "en vigueur",
+      "debut": 0,
+      "fin": 1079
+     },
+     {
+      "rang": 2,
+      "score": 0.8264073133468628,
+      "doc_id": "arrete_1666-26",
+      "articles": [
+       "préambule",
+       "premier",
+       "2"
+      ],
+      "statut": "en vigueur",
+      "debut": 0,
+      "fin": 1099
+     },
+     {
+      "rang": 3,
+      "score": 0.8230245113372803,
+      "doc_id": "arrete_2924-17",
+      "articles": [
+       "4",
+       "5",
+       "6",
+       "7"
+      ],
+      "statut": "en vigueur",
+      "debut": 4117,
+      "fin": 5009
+     },
+     {
+      "rang": 4,
+      "score": 0.8222458362579346,
+      "doc_id": "arrete_1665-26",
+      "articles": [
+       "préambule",
+       "premier",
+       "2"
+      ],
+      "statut": "en vigueur",
+      "debut": 0,
+      "fin": 1464
+     },
+     {
+      "rang": 5,
+      "score": 0.8204663991928101,
+      "doc_id": "arrete_2562-10",
+      "articles": [
+       "préambule",
+       "premier",
+       "2"
+      ],
+      "statut": "en vigueur",
+      "debut": 0,
+      "fin": 983
+     }
+    ]
+   },
+   "bm25": {
+    "rang": 124,
+    "top5": [
+     {
+      "rang": 1,
+      "score": 8.157786714102892,
+      "doc_id": "arrete_1665-26",
+      "articles": [
+       "préambule",
+       "premier",
+       "2"
+      ],
+      "statut": "en vigueur",
+      "debut": 0,
+      "fin": 1464
+     },
+     {
+      "rang": 2,
+      "score": 8.011520877696576,
+      "doc_id": "arrete_2924-17",
+      "articles": [
+       "préambule",
+       "premier",
+       "2"
+      ],
+      "statut": "en vigueur",
+      "debut": 0,
+      "fin": 1553
+     },
+     {
+      "rang": 3,
+      "score": 5.965070319355048,
+      "doc_id": "arrete_2564-10",
+      "articles": [
+       "préambule",
+       "premier",
+       "2"
+      ],
+      "statut": "en vigueur",
+      "debut": 0,
+      "fin": 1496
+     },
+     {
+      "rang": 4,
+      "score": 5.751296396493311,
+      "doc_id": "decret_2-25-1062",
+      "articles": [
+       "3",
+       "4",
+       "5",
+       "6"
+      ],
+      "statut": "en vigueur",
+      "debut": 1179,
+      "fin": 2073
+     },
+     {
+      "rang": 5,
+      "score": 5.448794143011689,
+      "doc_id": "arrete_130-19",
+      "articles": [
+       "3",
+       "4",
+       "5",
+       "6"
+      ],
+      "statut": "en vigueur",
+      "debut": 1380,
+      "fin": 2225
+     }
+    ]
+   }
+  },
+  {
+   "question": "Un épargnant peut-il récupérer son argent quand il veut ?",
+   "doc_attendu": "loi_03-25",
+   "phrase_attendue": "rachetées à tout moment",
+   "baseline": {
+    "rang": 99,
+    "top5": [
+     {
+      "rang": 1,
+      "score": 0.8297921419143677,
+      "doc_id": "loi_33-06",
+      "articles": [
+       "29",
+       "30",
+       "31"
+      ],
+      "statut": "en vigueur",
+      "debut": 37954,
+      "fin": 39605
+     },
+     {
+      "rang": 2,
+      "score": 0.8204323053359985,
+      "doc_id": "loi_33-06",
+      "articles": [
+       "3-1",
+       "4"
+      ],
+      "statut": "en vigueur",
+      "debut": 7111,
+      "fin": 8680
+     },
+     {
+      "rang": 3,
+      "score": 0.8192969560623169,
+      "doc_id": "loi_33-06",
+      "articles": [
+       "106",
+       "106-1",
+       "107",
+       "108",
+       "109",
+       "110"
+      ],
+      "statut": "en vigueur",
+      "debut": 87786,
+      "fin": 89359
+     },
+     {
+      "rang": 4,
+      "score": 0.8188114166259766,
+      "doc_id": "arrete_2564-10",
+      "articles": [
+       "préambule",
+       "premier",
+       "2"
+      ],
+      "statut": "en vigueur",
+      "debut": 0,
+      "fin": 1496
+     },
+     {
+      "rang": 5,
+      "score": 0.8177796602249146,
+      "doc_id": "loi_33-06",
+      "articles": [
+       "111-3",
+       "111-4",
+       "111-5",
+       "112",
+       "113"
+      ],
+      "statut": "en vigueur",
+      "debut": 92001,
+      "fin": 93618
+     }
+    ]
+   },
+   "bm25": {
+    "rang": "absent",
+    "top5": [
+     {
+      "rang": 1,
+      "score": 5.354567860010217,
+      "doc_id": "arrete_2541-13_abroge",
+      "articles": [
+       "premier",
+       "2"
+      ],
+      "statut": "abrogé",
+      "debut": 1315,
+      "fin": 2805
+     },
+     {
+      "rang": 2,
+      "score": 5.303647600292228,
+      "doc_id": "dahir_1-93-213_abroge",
+      "articles": [
+       "47",
+       "48",
+       "49"
+      ],
+      "statut": "abrogé",
+      "debut": 25290,
+      "fin": 26822
+     },
+     {
+      "rang": 3,
+      "score": 5.0476397611817125,
+      "doc_id": "circulaire_consolidee_livre_2",
+      "articles": [
+       "II.1.32",
+       "II.1.33",
+       "II.1.34"
+      ],
+      "statut": "en vigueur",
+      "debut": 14901,
+      "fin": 16635
+     },
+     {
+      "rang": 4,
+      "score": 5.032457420569744,
+      "doc_id": "circulaire_02-18",
+      "articles": [
+       "32",
+       "33",
+       "34",
+       "35",
+       "36"
+      ],
+      "statut": "en vigueur",
+      "debut": 24059,
+      "fin": 25917
+     }
+    ]
+   }
+  }
+ ]
+}
