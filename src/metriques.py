@@ -39,3 +39,8 @@ def moyenne_ic(valeurs, tirages=2000, graine=0):
     alea, n = random.Random(graine), len(valeurs)
     m = sorted(sum(alea.choices(valeurs, k=n)) / n for _ in range(tirages))
     return sum(valeurs) / n, m[int(0.025 * tirages)], m[int(0.975 * tirages) - 1]
+
+def difference_ic(a, b, tirages=2000, graine=0):
+    """Écart moyen b - a sur les MÊMES questions, avec son intervalle à 95 %.
+    Si l'intervalle contient 0, on ne peut pas affirmer que les deux méthodes sont différentes."""
+    return moyenne_ic([y - x for x, y in zip(a, b)], tirages, graine)

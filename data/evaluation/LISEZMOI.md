@@ -11,6 +11,7 @@
 | `doc_2`, `article_2`, `phrase_2` | Deuxième source. Pour `multi_sauts`, les deux sont nécessaires ; sinon, une seule suffit |
 | `piege` | Texte proche ou dépassé qui donne une autre réponse |
 | `verifie_par`, `avis`, `commentaire` | À remplir pendant la relecture |
+| `groupe` | `reglage` (30 %, pour choisir les méthodes) ou `test` (70 %, résultat final seulement). Tiré au hasard dans chaque type, **ne plus modifier** |
 
 ## Relire une question
 1. La question est-elle claire et naturelle ? Se comprend-elle sans voir le texte ?
@@ -26,3 +27,4 @@ Après la relecture : `python -m tests.test_questions`.
 | Lot | Questions | `ok` | `corriger` | `supprimer` | Corrections appliquées |
 |---|---|---|---|---|---|
 | 1 | Q001 à Q035 | 33 | 2 | 0 | Q003 (réponse incomplète), Q027 (point de départ du délai) |
+| 2 | Q036 à Q095 | 59 | 1 | 0 | Q071 (exceptions ajoutées), Q041 et Q069 (questions précisées), Q089 (commentaire) |

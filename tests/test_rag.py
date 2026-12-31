@@ -1,5 +1,7 @@
 """Tests sans téléchargement de modèle : python -m tests.test_rag"""
-import re, zlib, numpy as np
+import re, zlib, yaml, numpy as np
+from src import corpus
+from src.chunkers import CHUNKERS
 from src.pipeline import RAG, afficher
 from src.retrievers import mots
 from src.generateur import citations, construire_prompt
@@ -12,6 +14,20 @@ class Enc:  # sac de mots haché : remplace le modèle d'embedding pendant le te
         for i, t in enumerate(textes):
             for w in re.findall(r"\w{4,}", t.lower()): X[i, zlib.crc32(w.encode()) % 4096] += 1
         return X / (np.linalg.norm(X, axis=1, keepdims=True) + 1e-9)
+
+def decouper(variante): return CHUNKERS[variante.pop("type")](docs, tok, encodeur=Enc(), **variante)
+docs = corpus.charger("data/corpus")
+for v in yaml.safe_load(open("configs/decoupages.yaml", encoding="utf-8"))["variantes"]:  # tous les découpages
+    taille, cs = v["chunker"]["taille"], decouper(dict(v["chunker"]))
+    assert all(docs[c["doc_id"]]["texte"][c["debut"]:c["fin"]] == c["texte"] for c in cs)
+    assert max(len(tok(c["texte"])["offset_mapping"]) for c in cs) <= taille
+    for d in docs.values():  # aucun morceau de texte perdu
+        ici, fin = [c for c in cs if c["doc_id"] == d["doc_id"]], 0
+        for c in ici:
+            assert not d["texte"][fin:c["debut"]].strip(); fin = c["fin"]
+        assert not d["texte"][fin:].strip()
+    if v["nom"] == "article_titre": assert "Loi n° 03-25 relative aux OPCVM, article 5" in {c["contexte"].strip() for c in cs}
+    print(f"{v['nom']:<14} {len(cs)} chunks")
 
 r = RAG("configs/baseline.yaml", tok, Enc(), lambda s, p: ("Le plafond est de 10 % [Doc-1] [Doc-9].", len(p.split()), 9))
 for d in r.docs.values():  # chaque texte est couvert en entier, positions exactes
