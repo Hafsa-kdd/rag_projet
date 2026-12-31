@@ -21,3 +21,8 @@
 
 Ne pas modifier `phrase_1` ni `phrase_2` : elles doivent rester identiques au corpus.
 Après la relecture : `python -m tests.test_questions`.
+
+## Bilan des relectures
+| Lot | Questions | `ok` | `corriger` | `supprimer` | Corrections appliquées |
+|---|---|---|---|---|---|
+| 1 | Q001 à Q035 | 33 | 2 | 0 | Q003 (réponse incomplète), Q027 (point de départ du délai) |

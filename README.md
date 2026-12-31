@@ -38,6 +38,10 @@ Ne jamais mettre de mot de passe ni de clé d'API dans le code.
 | `notebooks/02_bm25_vs_dense.ipynb` | Compare les deux récupérations sur quelques questions |
 | `src/questions.py` | Lit les questions d'évaluation et retrouve leur source dans le corpus |
 | `data/evaluation/questions.xlsx` | Questions, réponses et passages sources (voir le `LISEZMOI.md` du dossier) |
+| `src/metriques.py` | Recall@k, MRR, nDCG@k et intervalles de confiance |
+| `src/evaluer.py` | Compare des configurations : `python -m src.evaluer configs/baseline.yaml configs/bm25.yaml` |
+| `notebooks/03_evaluation.ipynb` | La même comparaison, dans Colab |
+| `tests/test_metriques.py` | Vérifie les métriques sur des cas calculés à la main |
 | `tests/test_questions.py` | Vérifie les questions : `python -m tests.test_questions` |
 | `tests/test_rag.py` | Tests sans modèle : `python -m tests.test_rag` |
 
