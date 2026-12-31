@@ -16,8 +16,11 @@ def localiser(docs, doc_id, phrase):
     article = next((a["article"] for a in docs[doc_id]["articles"] if a["debut"] <= debut < a["fin"]), "")
     return {"doc_id": doc_id, "article": article, "debut": debut, "fin": fin}
 
-def charger(chemin, docs):
-    """Renvoie les questions avec leurs sources. multi_sauts : toutes les sources sont nécessaires ;
+GROUPES = ("reglage", "test")
+
+def charger(chemin, docs, groupe=None):
+    """Renvoie les questions avec leurs sources. groupe : « reglage » pour choisir une méthode, « test » pour
+    mesurer le résultat final (une seule fois, à la fin), None pour tout. multi_sauts : toutes les sources sont nécessaires ;
     autres types : chaque source suffit (la même règle est écrite à deux endroits)."""
     res, erreurs = [], []
     lignes = load_workbook(chemin, data_only=True)["questions"].iter_rows(values_only=True)
@@ -28,6 +31,7 @@ def charger(chemin, docs):
         try:
             if q["type"] not in TYPES: raise ValueError(f"type inconnu : {q['type']}")
             if not q["question"].strip() or not q["reponse"].strip(): raise ValueError("question ou réponse vide")
+            if q.get("groupe") not in GROUPES: raise ValueError("groupe : « reglage » ou « test » attendu")
             q["sources"] = [localiser(docs, q[f"doc_{i}"], q[f"phrase_{i}"]) for i in (1, 2) if q[f"doc_{i}"]]
             attendu = {"sans_reponse": (0,), "multi_sauts": (2,)}.get(q["type"], (1, 2))
             if len(q["sources"]) not in attendu: raise ValueError(f"{len(q['sources'])} source(s) pour {q['type']}")
@@ -37,4 +41,4 @@ def charger(chemin, docs):
     ids = [q["id"] for q in res]
     erreurs += [f"{i} : identifiant en double" for i in {i for i in ids if ids.count(i) > 1}]
     if erreurs: raise ValueError("questions.xlsx à corriger :\n" + "\n".join(erreurs))
-    return res
+    return [q for q in res if groupe in (None, q["groupe"])]

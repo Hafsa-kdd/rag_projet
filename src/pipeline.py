@@ -7,15 +7,16 @@ from .generateur import ABSTENTION, SYSTEME, LLMLocal, citations, construire_pro
 
 class RAG:
     def __init__(self, config, tokenizer=None, encodeur=None, llm=None):
-        self.cfg = yaml.safe_load(open(config, encoding="utf-8"))
+        self.cfg = config if isinstance(config, dict) else yaml.safe_load(open(config, encoding="utf-8"))
         ch, re_, ge = dict(self.cfg["chunker"]), dict(self.cfg["retriever"]), dict(self.cfg["generateur"])
         # le découpage compte en tokens du modèle d'embedding ; BM25 n'en a pas, il faut donc l'indiquer dans « chunker »
         nom_tokenizer = ch.pop("tokenizer", None) or re_["modele"]
         if tokenizer is None:
             from transformers import AutoTokenizer
             tokenizer = AutoTokenizer.from_pretrained(nom_tokenizer)
+        self.tokenizer = tokenizer
         self.docs = corpus.charger(self.cfg["corpus"])
-        self.chunks = CHUNKERS[ch.pop("type")](self.docs, tokenizer, **ch)
+        self.chunks = CHUNKERS[ch.pop("type")](self.docs, tokenizer, encodeur=encodeur, **ch)
         self.top_k = re_.pop("top_k")
         self.retriever = RETRIEVERS[re_.pop("type")](self.chunks, encodeur=encodeur, **re_)
         self._llm, self._ge = llm, ge

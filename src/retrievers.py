@@ -3,6 +3,10 @@ import re, unicodedata
 from collections import Counter
 import faiss, numpy as np
 
+def a_indexer(c):
+    """Texte utilisé pour la recherche : le chunk, précédé de son en-tête si le découpage en ajoute un."""
+    return c.get("contexte", "") + c["texte"]
+
 class Dense:
     """Embeddings + index FAISS exact (produit scalaire = cosinus car vecteurs normalisés)."""
     def __init__(self, chunks, modele, encodeur=None):
@@ -13,7 +17,7 @@ class Dense:
         # les modèles E5 exigent les préfixes « query: » et « passage: »
         e5 = "e5" in modele.lower()
         self.pq, self.pp = ("query: ", "passage: ") if e5 else ("", "")
-        X = self._encoder([self.pp + c["texte"] for c in chunks])
+        X = self._encoder([self.pp + a_indexer(c) for c in chunks])
         self.index = faiss.IndexFlatIP(X.shape[1]); self.index.add(X)
 
     def _encoder(self, textes):
@@ -44,7 +48,7 @@ class BM25:
     k1 limite l'effet d'un mot répété ; b corrige l'avantage des chunks longs."""
     def __init__(self, chunks, k1=1.5, b=0.75, encodeur=None):  # encodeur : inutilisé, même interface que Dense
         self.chunks = chunks
-        docs = [mots(c["texte"]) for c in chunks]
+        docs = [mots(a_indexer(c)) for c in chunks]
         longueur = np.array([len(d) for d in docs]); norme = k1 * (1 - b + b * longueur / longueur.mean())
         self.index = {}  # mot -> (numéros des chunks, poids du mot dans ces chunks)
         for j, d in enumerate(docs):

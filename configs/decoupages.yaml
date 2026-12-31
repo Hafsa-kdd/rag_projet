@@ -1,0 +1,14 @@
+# Partie D, étape 1 : choisir le découpage. Tout est identique sauf « chunker ».
+# La première variante sert de référence. Lancer : python -m src.evaluer configs/decoupages.yaml
+commun:
+  corpus: data/corpus
+  retriever: {type: dense, modele: intfloat/multilingual-e5-base, top_k: 5}
+  generateur: {modele: Qwen/Qwen2.5-3B-Instruct, max_tokens: 400}
+variantes:
+  - {nom: fixe_400, chunker: {type: fixe, taille: 400, chevauchement: 50}}
+  - {nom: fixe_200, chunker: {type: fixe, taille: 200, chevauchement: 25}}
+  - {nom: recursif_400, chunker: {type: recursif, taille: 400}}
+  - {nom: recursif_200, chunker: {type: recursif, taille: 200}}
+  - {nom: article, chunker: {type: article, taille: 400}}
+  - {nom: article_titre, chunker: {type: article, taille: 400, contexte: true}}
+  - {nom: semantique, chunker: {type: semantique, taille: 400, modele: intfloat/multilingual-e5-base}}
