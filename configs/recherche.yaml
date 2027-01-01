@@ -1,0 +1,16 @@
+# Partie D, étape 2 : choisir la méthode de recherche. Le découpage est celui retenu à l'étape 1 (article + titre).
+# Les chunks sont toujours comptés avec le même tokenizer : ils sont identiques pour toutes les variantes.
+# La première variante sert de référence. Lancer : python -m src.evaluer configs/recherche.yaml
+commun:
+  corpus: data/corpus
+  chunker: {type: article, taille: 400, contexte: true, tokenizer: intfloat/multilingual-e5-base}
+  generateur: {modele: Qwen/Qwen2.5-3B-Instruct, max_tokens: 400}
+variantes:
+  - {nom: dense_e5, retriever: {type: dense, modele: intfloat/multilingual-e5-base, top_k: 5}}
+  - {nom: bm25, retriever: {type: bm25, top_k: 5}}
+  - {nom: hybride_e5, retriever: {type: hybride, modele: intfloat/multilingual-e5-base, fusion: rrf, top_k: 5}}
+  - {nom: hybride_e5_pond, retriever: {type: hybride, modele: intfloat/multilingual-e5-base, fusion: ponderee, top_k: 5}}
+  - {nom: dense_bge, retriever: {type: dense, modele: BAAI/bge-m3, top_k: 5}}
+  - {nom: hybride_bge, retriever: {type: hybride, modele: BAAI/bge-m3, fusion: rrf, top_k: 5}}
+  - {nom: dense_qwen, retriever: {type: dense, modele: Qwen/Qwen3-Embedding-0.6B, top_k: 5}}
+  - {nom: hybride_qwen, retriever: {type: hybride, modele: Qwen/Qwen3-Embedding-0.6B, fusion: rrf, top_k: 5}}

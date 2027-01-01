@@ -1,5 +1,6 @@
 """Méthodes de récupération. Chacune reçoit les chunks et fournit chercher(question, k)."""
 import re, unicodedata
+from functools import lru_cache
 from collections import Counter
 import faiss, numpy as np
 
@@ -7,17 +8,30 @@ def a_indexer(c):
     """Texte utilisé pour la recherche : le chunk, précédé de son en-tête si le découpage en ajoute un."""
     return c.get("contexte", "") + c["texte"]
 
+@lru_cache(maxsize=None)
+def charger_encodeur(modele):
+    """Chargé une seule fois, même si plusieurs configurations utilisent le même modèle."""
+    from sentence_transformers import SentenceTransformer
+    return SentenceTransformer(modele)
+
+def prefixes(modele):
+    """Texte à ajouter devant la question et devant les passages : chaque modèle a ses propres règles."""
+    m = modele.lower()
+    if "qwen3-embedding" in m:
+        return "Instruct: Given a web search query, retrieve relevant passages that answer the query\nQuery:", ""
+    if "e5" in m: return "query: ", "passage: "
+    return "", ""  # BGE-M3 n'en demande pas
+
+_VECTEURS = {}  # (modèle, textes) -> vecteurs des chunks, pour ne pas les recalculer à chaque configuration
+
 class Dense:
     """Embeddings + index FAISS exact (produit scalaire = cosinus car vecteurs normalisés)."""
     def __init__(self, chunks, modele, encodeur=None):
-        if encodeur is None:
-            from sentence_transformers import SentenceTransformer
-            encodeur = SentenceTransformer(modele)
-        self.enc, self.chunks = encodeur, chunks
-        # les modèles E5 exigent les préfixes « query: » et « passage: »
-        e5 = "e5" in modele.lower()
-        self.pq, self.pp = ("query: ", "passage: ") if e5 else ("", "")
-        X = self._encoder([self.pp + a_indexer(c) for c in chunks])
+        self.enc, self.chunks = encodeur or charger_encodeur(modele), chunks
+        self.pq, self.pp = prefixes(modele)
+        textes = tuple(self.pp + a_indexer(c) for c in chunks); cle = (id(self.enc), textes)
+        if cle not in _VECTEURS: _VECTEURS[cle] = self._encoder(list(textes))
+        X = _VECTEURS[cle]
         self.index = faiss.IndexFlatIP(X.shape[1]); self.index.add(X)
 
     def _encoder(self, textes):
@@ -65,4 +79,26 @@ class BM25:
         ordre = [j for j in np.argsort(-s, kind="stable")[:k] if s[j] > 0]
         return [{**self.chunks[j], "score": float(s[j]), "rang": r + 1} for r, j in enumerate(ordre)]
 
-RETRIEVERS = {"dense": Dense, "bm25": BM25}
+class Hybride:
+    """Combine dense et BM25, qui cherchent chacun leurs « candidats » meilleurs chunks.
+    rrf      : Reciprocal Rank Fusion, somme de 1 / (k_rrf + rang) ; n'utilise que les rangs
+    ponderee : poids * score dense + (1 - poids) * score BM25, chaque score étant ramené entre 0 et 1"""
+    def __init__(self, chunks, modele, fusion="rrf", k_rrf=60, poids=0.5, candidats=50, encodeur=None):
+        if fusion not in ("rrf", "ponderee"): raise ValueError("fusion : « rrf » ou « ponderee »")
+        self.chunks, self.fusion, self.k_rrf, self.poids, self.candidats = chunks, fusion, k_rrf, poids, candidats
+        self.dense, self.bm25 = Dense(chunks, modele, encodeur), BM25(chunks)
+
+    def chercher(self, question, k=5):
+        total, n = {}, max(k, self.candidats)
+        for methode, poids in ((self.dense, self.poids), (self.bm25, 1 - self.poids)):
+            trouves = methode.chercher(question, n)
+            if not trouves: continue
+            bas, haut = trouves[-1]["score"], trouves[0]["score"]
+            for p in trouves:
+                if self.fusion == "rrf": x = 1 / (self.k_rrf + p["rang"])
+                else: x = poids * ((p["score"] - bas) / (haut - bas) if haut > bas else 1.0)
+                total[p["id"]] = total.get(p["id"], 0) + x
+        ordre = sorted(total, key=lambda i: (-total[i], i))[:k]
+        return [{**self.chunks[i], "score": total[i], "rang": r + 1} for r, i in enumerate(ordre)]
+
+RETRIEVERS = {"dense": Dense, "bm25": BM25, "hybride": Hybride}

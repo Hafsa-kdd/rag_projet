@@ -48,4 +48,14 @@ assert [c["texte"] for c in b.chunks] == [c["texte"] for c in r.chunks]  # même
 trouves = b.retriever.chercher("arrêté 1665-26 liquidité OPCVM", 5)
 assert "arrete_1665-26" in [p["doc_id"] for p in trouves] and trouves[0]["score"] >= trouves[-1]["score"] > 0
 assert b.retriever.chercher("zzzz", 5) == []
+from src.retrievers import Hybride
+h = Hybride(b.chunks, "test", encodeur=Enc(), candidats=10); q = "arrêté 1665-26 liquidité OPCVM"
+rangs = [{p["id"]: p["rang"] for p in m.chercher(q, 10)} for m in (h.dense, h.bm25)]
+attendu = {i: sum(1 / (60 + r[i]) for r in rangs if i in r) for i in {*rangs[0], *rangs[1]}}
+res = h.chercher(q, 5)
+assert len({p["id"] for p in res}) == 5 and [p["rang"] for p in res] == [1, 2, 3, 4, 5]
+assert all(abs(p["score"] - attendu[p["id"]]) < 1e-12 for p in res) and abs(res[0]["score"] - max(attendu.values())) < 1e-12
+for poids, seul in ((1.0, h.dense), (0.0, h.bm25)):  # aux extrêmes, on retrouve chaque méthode seule
+    hp = Hybride(b.chunks, "test", fusion="ponderee", poids=poids, candidats=10, encodeur=Enc())
+    assert hp.chercher(q, 1)[0]["id"] == seul.chercher(q, 1)[0]["id"]
 afficher(x); print(len(r.chunks), "chunks. Tous les tests passent.")
