@@ -3,8 +3,9 @@ import time, yaml
 from . import corpus
 from .chunkers import CHUNKERS
 from .retrievers import RETRIEVERS
-from .rerankers import AvecReranking
-from .generateur import ABSTENTION, SYSTEME, LLMLocal, citations, construire_prompt
+from .rerankers import AvecReranking, RerankingLLM
+from .requetes import AvecTransformation
+from .generateur import ABSTENTION, SYSTEME, charger_llm, citations, construire_prompt
 
 class RAG:
     def __init__(self, config, tokenizer=None, encodeur=None, llm=None):
@@ -20,12 +21,21 @@ class RAG:
         self.chunks = CHUNKERS[ch.pop("type")](self.docs, tokenizer, encodeur=encodeur, **ch)
         self.top_k = re_.pop("top_k")
         self.retriever = RETRIEVERS[re_.pop("type")](self.chunks, encodeur=encodeur, **re_)
-        if self.cfg.get("reranker"): self.retriever = AvecReranking(self.retriever, **self.cfg["reranker"])
-        self._llm, self._ge = llm, ge
+        self._llm, self._ge, self.transformation = llm, ge, None
+        # question -> transformation -> recherche -> reranking (toujours avec la question d'origine)
+        if self.cfg.get("requete"):
+            self.retriever = self.transformation = AvecTransformation(self.retriever, self.obtenir_llm, **self.cfg["requete"])
+        if self.cfg.get("reranker"):
+            rr = dict(self.cfg["reranker"])
+            if rr.pop("type", "cross_encoder") == "llm": self.retriever = RerankingLLM(self.retriever, self.obtenir_llm, **rr)
+            else: self.retriever = AvecReranking(self.retriever, **rr)
+
+    def obtenir_llm(self):
+        if self._llm is None: self._llm = charger_llm(**self._ge)
+        return self._llm
 
     def repondre(self, question):
-        if self._llm is None: self._llm = LLMLocal(**self._ge)
-        t0 = time.perf_counter(); passages = self.retriever.chercher(question, self.top_k)
+        self.obtenir_llm(); t0 = time.perf_counter(); passages = self.retriever.chercher(question, self.top_k)
         t1 = time.perf_counter()
         rep, entree, sortie = self._llm(SYSTEME, construire_prompt(question, passages))
         t2 = time.perf_counter(); ok, faux = citations(rep, len(passages))

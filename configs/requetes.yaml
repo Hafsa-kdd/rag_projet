@@ -1,0 +1,13 @@
+# Partie D, étape 4 : transformer la question avant la recherche.
+# La première variante (question brute) sert de référence. Lancer : python -m src.evaluer configs/requetes.yaml
+commun:
+  corpus: data/corpus
+  chunker: {type: article, taille: 400, contexte: true, tokenizer: intfloat/multilingual-e5-base}
+  retriever: {type: hybride, modele: intfloat/multilingual-e5-base, fusion: ponderee, top_k: 5}
+  reranker: {modele: cross-encoder/mmarco-mMiniLMv2-L12-H384-v1, candidats: 20}
+  generateur: {modele: Qwen/Qwen2.5-3B-Instruct, max_tokens: 400}
+variantes:
+  - {nom: question_brute}
+  - {nom: reformulation, requete: {type: reformulation}}
+  - {nom: multi_requetes, requete: {type: multi_requetes, n: 3}}
+  - {nom: hyde, requete: {type: hyde}}

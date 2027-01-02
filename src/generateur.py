@@ -1,5 +1,6 @@
 """Construction du prompt (cours p. 236-238) et génération."""
 import re
+from functools import lru_cache
 
 ABSTENTION = "Je ne dispose pas de cette information dans les documents fournis."
 SYSTEME = f"""Tu es un assistant spécialisé dans la réglementation marocaine des organismes de placement collectif.
@@ -26,6 +27,11 @@ def citations(reponse, n_passages):
     c = sorted({int(x) for x in re.findall(r"Doc-(\d+)", reponse)})
     return [x for x in c if 1 <= x <= n_passages], [x for x in c if not 1 <= x <= n_passages]
 
+@lru_cache(maxsize=None)
+def charger_llm(modele, max_tokens=400):
+    """Chargé une seule fois, même s'il sert à plusieurs étapes ou à plusieurs configurations."""
+    return LLMLocal(modele, max_tokens)
+
 class LLMLocal:
     def __init__(self, modele, max_tokens=400):
         import torch
@@ -37,11 +43,11 @@ class LLMLocal:
         except TypeError: self.llm = AutoModelForCausalLM.from_pretrained(modele, torch_dtype=prec)  # anciennes versions
         self.llm.to("cuda" if gpu else "cpu"); self.max_tokens = max_tokens
 
-    def __call__(self, systeme, prompt):
+    def __call__(self, systeme, prompt, max_tokens=None):
         msgs = [{"role": "system", "content": systeme}, {"role": "user", "content": prompt}]
         texte = self.tok.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True)
         x = self.tok(texte, return_tensors="pt", add_special_tokens=False).to(self.llm.device)
-        y = self.llm.generate(**x, max_new_tokens=self.max_tokens, do_sample=False,
+        y = self.llm.generate(**x, max_new_tokens=max_tokens or self.max_tokens, do_sample=False,
                               temperature=None, top_p=None, top_k=None)
         n = x["input_ids"].shape[1]
         return self.tok.decode(y[0][n:], skip_special_tokens=True).strip(), n, int(y.shape[1] - n)
