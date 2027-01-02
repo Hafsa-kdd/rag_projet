@@ -58,4 +58,13 @@ assert all(abs(p["score"] - attendu[p["id"]]) < 1e-12 for p in res) and abs(res[
 for poids, seul in ((1.0, h.dense), (0.0, h.bm25)):  # aux extrêmes, on retrouve chaque méthode seule
     hp = Hybride(b.chunks, "test", fusion="ponderee", poids=poids, candidats=10, encodeur=Enc())
     assert hp.chercher(q, 1)[0]["id"] == seul.chercher(q, 1)[0]["id"]
+from src.rerankers import AvecReranking
+class Faux:  # note = nombre de mots de la question présents dans le passage
+    def predict(self, paires, **k): self.n = len(paires); return [sum(m in mots(p) for m in mots(q)) for q, p in paires]
+fx = Faux(); ar = AvecReranking(h, "test", candidats=8, cross_encoder=fx); av, ap = h.chercher(q, 12), ar.chercher(q, 12)
+assert fx.n == 8 and {p["id"] for p in ap[:8]} == {p["id"] for p in av[:8]}  # seuls les candidats sont relus
+assert [p["id"] for p in ap[8:]] == [p["id"] for p in av[8:]] and [p["rang"] for p in ap] == list(range(1, len(ap) + 1))
+assert [p["score"] for p in ap[:8]] == sorted((p["score"] for p in ap[:8]), reverse=True)
+assert all(av[p["rang_avant"] - 1]["id"] == p["id"] for p in ap)
+assert len(ar.chercher(q, 5)) == 5 and AvecReranking(b.retriever, "test", cross_encoder=fx).chercher("zzzz", 5) == []
 afficher(x); print(len(r.chunks), "chunks. Tous les tests passent.")
