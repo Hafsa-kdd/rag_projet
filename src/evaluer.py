@@ -35,6 +35,7 @@ def evaluer(rag, qs, profondeur=10):
         tokens = sum(len(rag.tokenizer(p["texte"], return_offsets_mapping=True, add_special_tokens=False, truncation=False,
                                        verbose=False)["offset_mapping"]) for p in passages[:5])
         lignes.append({"id": q["id"], "type": q["type"], "rang": rang, "latence_ms": latence, "tokens_top5": tokens, **m,
+                       **({"requetes": rag.transformation.requetes} if rag.transformation else {}),
                        "passages": [{c: p[c] for c in ("rang", "score", "doc_id", "articles", "debut", "fin")} for p in passages]})
     return lignes
 

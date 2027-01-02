@@ -67,4 +67,18 @@ assert [p["id"] for p in ap[8:]] == [p["id"] for p in av[8:]] and [p["rang"] for
 assert [p["score"] for p in ap[:8]] == sorted((p["score"] for p in ap[:8]), reverse=True)
 assert all(av[p["rang_avant"] - 1]["id"] == p["id"] for p in ap)
 assert len(ar.chercher(q, 5)) == 5 and AvecReranking(b.retriever, "test", cross_encoder=fx).chercher("zzzz", 5) == []
+from src.rerankers import RerankingLLM
+from src.requetes import AvecTransformation, nettoyer
+def llm_fixe(texte): return lambda: lambda systeme, prompt, max_tokens=None: (texte, 0, 0)
+assert nettoyer("Voici :\n1. « Quel délai ? »\n- 10 jours pour l'AMMC\n\nQuestion réécrite : Quel taux ?") == ["Quel délai ?", "10 jours pour l'AMMC", "Quel taux ?"]
+ids = lambda ps: [p["id"] for p in ps]
+t = AvecTransformation(h, llm_fixe("capital minimum SICAV"), "reformulation")
+assert ids(t.chercher(q, 5)) == ids(h.chercher("capital minimum SICAV", 5)) and t.requetes == ["capital minimum SICAV"]
+t = AvecTransformation(h, llm_fixe(f"1. {q}\n2. {q}"), "multi_requetes", candidats=10)
+assert ids(t.chercher(q, 5)) == ids(h.chercher(q, 5)) and t.requetes == [q]  # variantes identiques : même résultat
+t = AvecTransformation(h, llm_fixe("La liquidité\nest limitée."), "hyde"); assert len(t.chercher(q, 5)) == 5 and t.requetes == [q, "La liquidité est limitée."]
+t = AvecTransformation(h, llm_fixe(""), "hyde"); assert ids(t.chercher(q, 5)) == ids(h.chercher(q, 5))  # LLM muet
+av = ids(h.chercher(q, 10))
+assert ids(RerankingLLM(h, llm_fixe("3, 1, 99, 3"), candidats=4).chercher(q, 6)) == [av[2], av[0], av[1], av[3], av[4], av[5]]
+assert ids(RerankingLLM(h, llm_fixe("je ne sais pas"), candidats=4).chercher(q, 6)) == av[:6]
 afficher(x); print(len(r.chunks), "chunks. Tous les tests passent.")

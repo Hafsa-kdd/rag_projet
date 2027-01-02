@@ -1,0 +1,13 @@
+# Partie D, étape 5 : le reranking compense-t-il un moins bon découpage ? Et un LLM peut-il servir de reranker ?
+# Lancer : python -m src.evaluer configs/interactions.yaml
+commun:
+  corpus: data/corpus
+  chunker: {type: article, taille: 400, contexte: true, tokenizer: intfloat/multilingual-e5-base}
+  retriever: {type: hybride, modele: intfloat/multilingual-e5-base, fusion: ponderee, top_k: 5}
+  generateur: {modele: Qwen/Qwen2.5-3B-Instruct, max_tokens: 400}
+variantes:
+  - {nom: article_sans}
+  - {nom: article_minilm, reranker: {modele: cross-encoder/mmarco-mMiniLMv2-L12-H384-v1, candidats: 20}}
+  - {nom: article_llm, reranker: {type: llm, candidats: 10}}
+  - {nom: fixe_sans, chunker: {type: fixe, taille: 400, chevauchement: 50}}
+  - {nom: fixe_minilm, chunker: {type: fixe, taille: 400, chevauchement: 50}, reranker: {modele: cross-encoder/mmarco-mMiniLMv2-L12-H384-v1, candidats: 20}}
