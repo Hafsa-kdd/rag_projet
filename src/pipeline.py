@@ -3,6 +3,7 @@ import time, yaml
 from . import corpus
 from .chunkers import CHUNKERS
 from .retrievers import RETRIEVERS
+from .rerankers import AvecReranking
 from .generateur import ABSTENTION, SYSTEME, LLMLocal, citations, construire_prompt
 
 class RAG:
@@ -19,6 +20,7 @@ class RAG:
         self.chunks = CHUNKERS[ch.pop("type")](self.docs, tokenizer, encodeur=encodeur, **ch)
         self.top_k = re_.pop("top_k")
         self.retriever = RETRIEVERS[re_.pop("type")](self.chunks, encodeur=encodeur, **re_)
+        if self.cfg.get("reranker"): self.retriever = AvecReranking(self.retriever, **self.cfg["reranker"])
         self._llm, self._ge = llm, ge
 
     def repondre(self, question):

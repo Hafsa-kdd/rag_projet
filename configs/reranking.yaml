@@ -1,0 +1,13 @@
+# Partie D, étape 3 : reranking. Découpage et recherche sont ceux retenus aux étapes 1 et 2.
+# La première variante (sans reranking) sert de référence. Lancer : python -m src.evaluer configs/reranking.yaml
+commun:
+  corpus: data/corpus
+  chunker: {type: article, taille: 400, contexte: true, tokenizer: intfloat/multilingual-e5-base}
+  retriever: {type: hybride, modele: intfloat/multilingual-e5-base, fusion: ponderee, top_k: 5}
+  generateur: {modele: Qwen/Qwen2.5-3B-Instruct, max_tokens: 400}
+variantes:
+  - {nom: sans_reranking}
+  - {nom: minilm_20, reranker: {modele: cross-encoder/mmarco-mMiniLMv2-L12-H384-v1, candidats: 20}}
+  - {nom: minilm_50, reranker: {modele: cross-encoder/mmarco-mMiniLMv2-L12-H384-v1, candidats: 50}}
+  - {nom: bge_20, reranker: {modele: BAAI/bge-reranker-v2-m3, candidats: 20}}
+  - {nom: bge_50, reranker: {modele: BAAI/bge-reranker-v2-m3, candidats: 50}}
